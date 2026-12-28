@@ -1,0 +1,10 @@
+{
+  "name": "k2-hh1-theo-doi-phap-ly",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}

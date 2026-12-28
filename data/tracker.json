@@ -1,0 +1,1972 @@
+{
+  "duAn": {
+    "ten": "Starlake K2-HH1",
+    "maLo": "K2-HH1",
+    "diaDiem": "phường Xuân Đỉnh, Hà Nội",
+    "giaiDoanHienTai": "Thương thảo JVA và DA",
+    "ngayXacNhanGiaiDoan": "2026-12-28",
+    "nguonXacNhan": "Trang Phan xác nhận ngày 28/12/2026",
+    "phuongAn": "THT chuyển nhượng phần dự án K2-HH1 cho công ty cổ phần dự án (SPV) do DECV, THT và nhà đầu tư tài chính góp vốn, theo dự thảo JVA Rev3 tháng 12/2026, chưa ký.",
+    "tuCachDECV": "Cổ đông 51% và bên phát triển chính theo JVA Rev3. Chủ đầu tư trên hồ sơ nhà nước là THT trước chuyển nhượng và SPV sau chuyển nhượng.",
+    "canhBao": "Lưu đồ PTA ngày 03/11/2026 đi tuyến Sở Xây dựng (mã 1.013777). Starlake đã có IRC nên hồ sơ chuyển nhượng K2-HH1 đi tuyến đầu tư: nộp tại Trung tâm Phục vụ hành chính công, Sở Tài chính thụ lý. Nhánh thủ tục cụ thể chờ xác nhận bằng văn bản, xem HD-01 và HD-02.",
+    "nguon": {
+      "ten": "Quy trình pháp lý dự án Starlake K2-HH1",
+      "url": "https://claude.ai/artifact/JK4EjC92dg6tU5QoHweYcG",
+      "phienBan": "Bản sửa 17",
+      "ngay": "2026-12-28",
+      "ghiChu": "Cập nhật thêm theo góp ý của Trang Phan ngày 28/12/2026, JVA Rev3, dự thảo DA và quy trình IRC, ERC nội bộ."
+    },
+    "phienBanDuLieu": "2026-12-28-b"
+  },
+  "mocSPV": {
+    "ngayCapERC": null
+  },
+  "vaiTroDECV": [
+    {
+      "vaiTro": "Cổ đông chi phối",
+      "noiDung": "Góp 51%; đề cử 3/5 thành viên HĐQT, Chủ tịch HĐQT, Trưởng Ban kiểm soát",
+      "canCu": "Điều 4.1, 5.3",
+      "gioiHan": "Quyết định qua cơ quan của SPV, không thay SPV"
+    },
+    {
+      "vaiTro": "Quyền đề cử điều hành",
+      "noiDung": "Đề cử Tổng Giám đốc kiêm người đại diện theo pháp luật của SPV",
+      "canCu": "Điều 5.6",
+      "gioiHan": "Người này ký cho SPV, không ký cho DECV"
+    },
+    {
+      "vaiTro": "Bên phát triển chính",
+      "noiDung": "Nghiên cứu, ý tưởng, thiết kế, điều phối giấy phép, quản lý chi phí và tiến độ",
+      "canCu": "Điều 9.2",
+      "gioiHan": "Là vai trò hợp đồng, không phải tư cách chủ đầu tư theo luật"
+    },
+    {
+      "vaiTro": "Đầu mối thành lập",
+      "noiDung": "Chủ trì hồ sơ IRC ban đầu và ERC",
+      "canCu": "Điều 3.1.2, 9.2",
+      "gioiHan": "Cả ba bên cùng đứng tên IRC ban đầu"
+    },
+    {
+      "vaiTro": "Nhà thầu chính và dịch vụ",
+      "noiDung": "Tiền khởi công, thiết kế, thi công, PM/DM, bán hàng, cho thuê, tiếp thị. Phí trọn gói, hoặc 15% chi phí thuê ngoài",
+      "canCu": "Điều 9.6",
+      "gioiHan": "Từng hợp đồng là giao dịch liên quan; cần đủ điều kiện năng lực"
+    }
+  ],
+  "mocLuat": [
+    {
+      "ngay": "2027-03-01",
+      "ten": "Luật 46/2026/QH16 (môi trường), Luật 24/2026/QH16 và luật PCCC sửa đổi có hiệu lực",
+      "tenNgan": "Môi trường, PCCC, xây dựng",
+      "anhHuong": "Phân loại lại môi trường và rà lại quy trình thẩm định PCCC trước khi làm Giai đoạn 7.",
+      "trongYeu": false
+    },
+    {
+      "ngay": "2027-03-31",
+      "ten": "Luật 34/2026/QH16 sửa quy định về đầu tư có hiệu lực",
+      "tenNgan": "Đầu tư sửa đổi",
+      "anhHuong": "Theo bản trích, luật không sửa Điều 19, 21, 26, 27, 33, 34 về IRC và chuyển nhượng dự án. Kiểm tra nghị định hướng dẫn trước khi nộp Giai đoạn 4.",
+      "trongYeu": false
+    },
+    {
+      "ngay": "2027-07-01",
+      "ten": "Luật Đất đai 47/2026/QH16, Luật Kinh doanh bất động sản 48/2026/QH16 và Luật Nhà ở 56/2026/QH16 có hiệu lực",
+      "tenNgan": "Đất đai, KDBĐS, Nhà ở mới",
+      "anhHuong": "Hồ sơ chuyển nhượng hợp lệ nên nộp trước ngày này. Phạm vi chuyển tiếp của Điều 63.4 Luật 48/2026 với hồ sơ tuyến đầu tư: CHƯA XÁC MINH.",
+      "trongYeu": true
+    }
+  ],
+  "hanhDong": [
+    {
+      "id": "HD-01",
+      "viec": "Sửa lưu đồ PTA sang tuyến đầu tư: nộp tại Trung tâm Phục vụ hành chính công, Sở Tài chính thụ lý",
+      "phuTrach": "Phát triển kinh doanh, Pháp chế DECV",
+      "han": "2027-01-05",
+      "bangChungYeuCau": "Lưu đồ PTA bản mới có người duyệt",
+      "chiTiet": [
+        [
+          "Nơi tiếp nhận",
+          "Chi nhánh Trung tâm Phục vụ hành chính công Hà Nội, bưu chính, hoặc trực tuyến trên Cổng Dịch vụ công quốc gia"
+        ],
+        [
+          "Bên nộp và thụ lý",
+          "THT đứng nộp. Sở Tài chính thụ lý ở cả hai nhánh dưới đây"
+        ],
+        [
+          "Nhánh A",
+          "Starlake có chấp thuận chủ trương và Quyết định chấp thuận nhà đầu tư, không đổi nội dung chủ trương: khoản 8 Điều 57, mã 1.009644. Sở lấy ý kiến và thẩm định, Chủ tịch UBND TP quyết định. Tổng 17 ngày làm việc từ hồ sơ hợp lệ: 14 ngày thẩm định, đã gồm 2 ngày gửi và 7 ngày lấy ý kiến, cộng 3 ngày quyết định"
+        ],
+        [
+          "Nhánh B",
+          "Starlake có IRC, không thuộc diện chấp thuận chủ trương hoặc không thuộc trường hợp phải điều chỉnh chủ trương: khoản 11 Điều 57 và khoản 2 Điều 56, mã 1.009647. Sở Tài chính điều chỉnh IRC trong 7 ngày làm việc"
+        ],
+        [
+          "Vì sao không đi Sở Xây dựng",
+          "Mã 1.013777 của Sở Xây dựng ([QĐ 853/QĐ-TTPVHCC ngày 17/6/2026](https://ttpvhcc.hanoi.gov.vn/van-ban-chi-dao-dieu-hanh/ve-viec-cong-bo-danh-muc-thu-tuc-hanh-chinh-duoc-sua-doi-bo-sung-va-bi-bai-bo-trong-linh-vuc-kinh-d-255409)) vẫn được công bố, nhưng dành cho dự án không thuộc Điều 41.1. Dự án đã được cấp, điều chỉnh IRC thì theo pháp luật đầu tư. IRC 6524524427 của THT được điều chỉnh lần 10 ngày 05/02/2025, theo dự thảo DA"
+        ],
+        [
+          "Căn cứ",
+          "[Điều 41.1 Luật 29/2023](https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx); [Điều 51.7](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf) và [Điều 34.2 Luật 143/2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf); [Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57); [QĐ 1243/QĐ-TTPVHCC ngày 15/10/2026](https://luatvietnam.vn/dau-tu/quyet-dinh-1243-qd-ttpvhcc-ha-noi-2026-phe-duyet-quy-trinh-noi-bo-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-dau-tu-451387-d2.html)"
+        ],
+        [
+          "Còn mở",
+          "Nhánh A hay nhánh B: CHƯA XÁC MINH, xem HD-02"
+        ],
+        [
+          "Quy trình đầy đủ",
+          "[TT-05: PTA: cho phép chuyển nhượng dự án K2-HH1](#thutuc/TT-05)"
+        ]
+      ],
+      "trangThai": "dang_lam",
+      "ghiChu": "28/12/2026: đã tra lại tuyến theo quy định hiện hành, qua bản trích. Còn phải sửa lưu đồ và đối chiếu bản gốc.",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-02",
+      "viec": "Gửi văn bản đề nghị Sở Tài chính xác nhận hồ sơ PTA đi nhánh A hay nhánh B",
+      "phuTrach": "THT ký, DECV góp ý",
+      "han": "2027-01-08",
+      "bangChungYeuCau": "Công văn và giấy tiếp nhận",
+      "chiTiet": [
+        [
+          "Nội dung cần hỏi",
+          "Starlake đang có những văn bản đầu tư nào, từ đó áp dụng khoản 8 hay khoản 11 Điều 57. Hợp đồng đặt cọc (DA) có được chấp nhận là hợp đồng nguyên tắc trong hồ sơ không"
+        ],
+        [
+          "Cần chuẩn bị",
+          "Bản gốc IRC 6524524427 và các lần điều chỉnh; văn bản chấp thuận chủ trương, chấp thuận nhà đầu tư nếu có"
+        ],
+        [
+          "Không nên dựa vào",
+          "[Điều 103 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-103) về dự án thứ cấp trong khu đô thị. Khoản 5 Điều 52 Luật 143/2025 yêu cầu dự án triển khai trước 01/01/2021 và đã có GCN. K2-HH1 được giao đất tháng 7/2025, nên nhiều khả năng không thuộc diện này"
+        ],
+        [
+          "Căn cứ",
+          "[Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57); [QĐ 1243/QĐ-TTPVHCC ngày 15/10/2026](https://luatvietnam.vn/dau-tu/quyet-dinh-1243-qd-ttpvhcc-ha-noi-2026-phe-duyet-quy-trinh-noi-bo-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-dau-tu-451387-d2.html)"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-03",
+      "viec": "Tập hợp chứng từ GPMB, giao đất và nghĩa vụ tài chính đã hoàn thành",
+      "phuTrach": "Pháp chế và Tài chính THT",
+      "han": "2027-01-15",
+      "bangChungYeuCau": "Bộ bản sao chứng thực và danh mục đối chiếu bản gốc",
+      "chiTiet": [
+        [
+          "Cần có",
+          "Hồ sơ hoàn thành bồi thường, GPMB; biên bản bàn giao đất trên thực địa; QĐ 3683/QĐ-UBND; QĐ 2216/QĐ-UBND; Thông báo 20315/TB-HAN-QLD; chứng từ nộp 2.320.088.995.051 VND; xác nhận hoàn thành nghĩa vụ của cơ quan thuế"
+        ],
+        [
+          "Lưu ý",
+          "Đây là bước chứng minh điều đã hoàn thành, không phải làm lại thủ tục"
+        ],
+        [
+          "Căn cứ",
+          "[Điều 40.1 và 40.3 Luật 29/2023](https://hethongphapluat.com/luat-kinh-doanh-bat-dong-san-2023/dieu-40)"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-04",
+      "viec": "Xác nhận GCN và tình trạng thế chấp của lô K2-HH1, điền đủ Phụ lục 2 của DA",
+      "phuTrach": "Pháp chế THT",
+      "han": "2027-01-15",
+      "bangChungYeuCau": "Bản sao GCN, kết quả tra cứu biện pháp bảo đảm, Phụ lục 2 đã điền",
+      "chiTiet": [
+        [
+          "Vì sao cần",
+          "DA Điều 3.7 buộc THT giao bản gốc GCN để cấp GCN mới. Nếu đang thế chấp thì phải giải chấp trước khi chuyển nhượng"
+        ],
+        [
+          "Căn cứ",
+          "[Điều 40.1 Luật 29/2023](https://hethongphapluat.com/luat-kinh-doanh-bat-dong-san-2023/dieu-40); DA Điều 3.7, Phụ lục 2"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-05",
+      "viec": "Hỏi việc cấp GCN cho SPV có phải làm lại thủ tục giao đất và nộp thêm tiền đất không",
+      "phuTrach": "THT ký, DECV góp ý",
+      "han": "2027-01-15",
+      "bangChungYeuCau": "Văn bản trả lời của Sở Nông nghiệp và Môi trường, cơ quan thuế",
+      "chiTiet": [
+        [
+          "Vì sao cần",
+          "THT đã nộp đủ, nhưng DA giao mọi khoản phát sinh sau đó cho SPV và không có trần"
+        ],
+        [
+          "Căn cứ",
+          "[Điều 42.3 Luật 29/2023](https://hethongphapluat.com/luat-kinh-doanh-bat-dong-san-2023/dieu-42); DA Điều 2.4(b), 2.4(c)"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-06",
+      "viec": "Sửa sai lệch trong quy trình IRC và ERC ngày 15/12/2026",
+      "phuTrach": "Phát triển kinh doanh, Pháp chế DECV",
+      "han": "2027-01-08",
+      "bangChungYeuCau": "Hai quy trình bản mới khớp JVA Rev3",
+      "chiTiet": [
+        [
+          "Điểm sai",
+          "Nhà đầu tư tài chính ghi 21% thay vì 25%, nên tổng chỉ là 96%. Vốn ban đầu của bên này ghi 13,5 triệu USD thay vì 13,75 triệu USD, nên cộng lại là 14,25 triệu USD thay vì 14,5 triệu USD. Quy trình ERC ghi Ủy ban kiểm toán, còn JVA ghi Ban kiểm soát"
+        ],
+        [
+          "Tài liệu",
+          "[quy trình IRC 15/12/2026](https://drive.google.com/file/d/1yAVpZRXG31AEVvA2AsOmnmN0mqbq7-G4/view); [quy trình ERC 15/12/2026](https://drive.google.com/file/d/1L3zFf_U1o1qTOKIS9mrFDjzrCwLUKbux/view); JVA Rev3 Điều 4.1, 4.2"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-07",
+      "viec": "Tham vấn Sở Tài chính về IRC ban đầu và việc dùng vốn góp để đặt cọc",
+      "phuTrach": "DECV",
+      "han": "2027-01-15",
+      "bangChungYeuCau": "Biên bản làm việc hoặc văn bản hướng dẫn",
+      "chiTiet": [
+        [
+          "Nội dung cần hỏi",
+          "Mô tả dự án sơ bộ thế nào cho đúng thực tế; vốn góp theo IRC ban đầu có được dùng để đặt cọc theo DA không; đợt góp 40,5 triệu USD có phải đăng ký góp vốn, mua cổ phần (mã 1.009729) không; sau PTA, SPV xin IRC mới hay điều chỉnh IRC ban đầu"
+        ],
+        [
+          "Căn cứ",
+          "JVA Điều 3.1.2; Điều 39 NĐ 96/2026, mã 1.009664"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-08",
+      "viec": "Gửi ý kiến đàm phán JVA và DA",
+      "phuTrach": "Pháp chế DECV, luật sư",
+      "han": "2027-01-15",
+      "bangChungYeuCau": "Bản so sánh thay đổi",
+      "chiTiet": [
+        [
+          "Phạm vi",
+          "12 điểm tại phần JVA và DA của trang này"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-09",
+      "viec": "Lập dòng tiền và phương án tín dụng cho giá chuyển nhượng, VAT, tiền đất phát sinh",
+      "phuTrach": "Tài chính DECV và THT",
+      "han": "2027-01-22",
+      "bangChungYeuCau": "Mô hình tài chính có giả định, thư quan tâm của ngân hàng",
+      "chiTiet": [
+        [
+          "Số liệu DA",
+          "Đặt cọc 285,1 tỷ, đợt hai 855,4 tỷ, đợt cuối 1.710,7 tỷ đồng, chưa gồm VAT"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-10",
+      "viec": "Kết luận có phải thông báo tập trung kinh tế không",
+      "phuTrach": "Tài chính, luật sư",
+      "han": "2027-01-29",
+      "bangChungYeuCau": "Ý kiến pháp lý có số liệu",
+      "chiTiet": [
+        [
+          "Vì sao cần",
+          "Giá chuyển nhượng khoảng 2.851 tỷ đồng, cao hơn ngưỡng giá trị giao dịch 2.000 tỷ đồng"
+        ],
+        [
+          "Căn cứ",
+          "[NQ 66.18/2026/NQ-CP](https://moit.gov.vn/bo-cong-thuong-ho-tro-chinh-quyen-hai-cap/tin-tuc-chinh-sach/thay-doi-nguong-thong-bao-tap-trung-kinh-te.html); JVA Điều 3"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-11",
+      "viec": "Ký JVA, nhận thư cam kết góp vốn, thống nhất mẫu DA",
+      "phuTrach": "Người có thẩm quyền của DECV, THT, nhà đầu tư tài chính",
+      "han": "2027-02-26",
+      "bangChungYeuCau": "JVA đã ký, thư cam kết góp vốn",
+      "chiTiet": [],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-12",
+      "viec": "Nộp hồ sơ IRC ban đầu",
+      "phuTrach": "DECV chủ trì, ba bên cùng đứng tên",
+      "han": "2027-03-05",
+      "bangChungYeuCau": "Mã hồ sơ, giấy tiếp nhận",
+      "chiTiet": [
+        [
+          "Thời hạn xử lý",
+          "10 ngày làm việc từ hồ sơ hợp lệ, mã 1.009664"
+        ],
+        [
+          "Quy trình đầy đủ",
+          "[TT-01: Cấp IRC lần đầu cho dự án sơ bộ](#thutuc/TT-01)"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-13",
+      "viec": "Nhận ERC của SPV, mở tài khoản vốn đầu tư",
+      "phuTrach": "DECV chủ trì",
+      "han": "2027-03-31",
+      "bangChungYeuCau": "ERC, xác nhận tài khoản vốn",
+      "chiTiet": [
+        [
+          "Quy trình đầy đủ",
+          "[TT-02: Lập SPV và cấp ERC](#thutuc/TT-02)"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-14",
+      "viec": "Quyết định nộp hồ sơ PTA theo luật hiện hành hay chờ luật mới",
+      "phuTrach": "Lãnh đạo DECV và THT",
+      "han": "2027-04-29",
+      "bangChungYeuCau": "Biên bản quyết định",
+      "chiTiet": [
+        [
+          "Cần xét",
+          "Luật 34/2026/QH16 về đầu tư từ 31/3/2027 và ba luật mới từ 01/7/2027"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    },
+    {
+      "id": "HD-15",
+      "viec": "Nộp hồ sơ PTA hợp lệ tại Trung tâm Phục vụ hành chính công",
+      "phuTrach": "THT nộp, SPV cung cấp hồ sơ bên nhận",
+      "han": "2027-05-31",
+      "bangChungYeuCau": "Mã hồ sơ, giấy tiếp nhận",
+      "chiTiet": [
+        [
+          "Quy trình đầy đủ",
+          "[TT-05: PTA: cho phép chuyển nhượng dự án K2-HH1](#thutuc/TT-05)"
+        ]
+      ],
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": "",
+      "bangChung": ""
+    }
+  ],
+  "giaiDoan": [
+    {
+      "so": 1,
+      "ten": "Ký JVA",
+      "chuTri": "DECV, THT, nhà đầu tư tài chính",
+      "cong": "JVA đã ký, mẫu DA thống nhất, có kết luận về tập trung kinh tế",
+      "mocDeXuat": "26/02/2027",
+      "han": "2027-02-26",
+      "luuY": [],
+      "viec": [
+        {
+          "id": "G1.1",
+          "viec": "Ký JVA kèm điều lệ và mẫu DA",
+          "thucHien": "DECV, THT, nhà đầu tư tài chính",
+          "coQuan": "Không",
+          "thoaThuan": "JVA Điều 2 đến 5",
+          "canCu": "Luật 59/2020/QH14",
+          "trangThai": "dang_lam",
+          "ghiChu": "Đang thương thảo JVA và DA, theo xác nhận ngày 28/12/2026.",
+          "bangChung": ""
+        },
+        {
+          "id": "G1.2",
+          "viec": "Nhận thư cam kết góp vốn của nhà đầu tư tài chính",
+          "thucHien": "Nhà đầu tư tài chính",
+          "coQuan": "Không",
+          "thoaThuan": "JVA Điều 2, phần cam kết của nhà đầu tư tài chính",
+          "canCu": "Theo JVA",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        },
+        {
+          "id": "G1.3",
+          "viec": "Thông báo tập trung kinh tế nếu thuộc diện",
+          "thucHien": "Ba bên",
+          "coQuan": "Ủy ban Cạnh tranh Quốc gia",
+          "thoaThuan": "JVA Điều 3, phần tập trung kinh tế",
+          "canCu": "Luật 23/2018/QH14; [NQ 66.18/2026/NQ-CP](https://moit.gov.vn/bo-cong-thuong-ho-tro-chinh-quyen-hai-cap/tin-tuc-chinh-sach/thay-doi-nguong-thong-bao-tap-trung-kinh-te.html)",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        }
+      ]
+    },
+    {
+      "so": 2,
+      "ten": "Xin IRC ban đầu và ERC",
+      "chuTri": "DECV chủ trì, ba bên cùng đứng tên IRC",
+      "cong": "Có IRC ban đầu và ERC của SPV",
+      "mocDeXuat": "31/3/2027",
+      "han": "2027-03-31",
+      "luuY": [],
+      "viec": [
+        {
+          "id": "G2.1",
+          "viec": "IRC ban đầu cho dự án sơ bộ",
+          "thucHien": "DECV, THT, nhà đầu tư tài chính",
+          "coQuan": "Sở Tài chính, 10 ngày làm việc",
+          "thoaThuan": "JVA Điều 3.1.2",
+          "canCu": "Điều 39 NĐ 96/2026; [QĐ 1243/QĐ-TTPVHCC ngày 15/10/2026](https://luatvietnam.vn/dau-tu/quyet-dinh-1243-qd-ttpvhcc-ha-noi-2026-phe-duyet-quy-trinh-noi-bo-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-dau-tu-451387-d2.html)",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": "",
+          "thuTuc": [
+            "TT-01"
+          ]
+        },
+        {
+          "id": "G2.2",
+          "viec": "ERC của công ty cổ phần, có ngành kinh doanh bất động sản",
+          "thucHien": "Các cổ đông sáng lập",
+          "coQuan": "Cơ quan đăng ký kinh doanh",
+          "thoaThuan": "JVA Điều 3.1.2, 3.2",
+          "canCu": "Điều 22 Luật 59/2020; NĐ 168/2025, sửa bởi NĐ 296/2026",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": "",
+          "thuTuc": [
+            "TT-02"
+          ]
+        }
+      ]
+    },
+    {
+      "so": 3,
+      "ten": "Góp vốn ban đầu và ký DA",
+      "chuTri": "SPV, THT",
+      "cong": "Đủ 14,5 triệu USD, SPV phê chuẩn JVA, DA có hiệu lực",
+      "mocDeXuat": "29/4/2027",
+      "han": "2027-04-29",
+      "luuY": [],
+      "viec": [
+        {
+          "id": "G3.1",
+          "viec": "Mở tài khoản vốn, góp 14,5 triệu USD",
+          "thucHien": "Ba bên góp vào SPV",
+          "coQuan": "Ngân hàng được phép",
+          "thoaThuan": "JVA Điều 3.3, 4.2: 20 ngày làm việc từ thông báo, chậm nhất 80 ngày từ ERC",
+          "canCu": "Điều 113 Luật 59/2020: 90 ngày từ ERC",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": "",
+          "thuTuc": [
+            "TT-02"
+          ]
+        },
+        {
+          "id": "G3.2",
+          "viec": "SPV phê chuẩn JVA và chấp thuận DA",
+          "thucHien": "SPV",
+          "coQuan": "Không",
+          "thoaThuan": "JVA Điều 3, phần phê chuẩn",
+          "canCu": "Điều 18 và [Điều 167 Luật 59/2020](https://luatduonggia.vn/phap-luat/hop-dong-giao-dich-giua-cong-ty-co-phan-voi-nguoi-co-lien-quan-theo-quy-dinh-cua-phap-luat/)",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        },
+        {
+          "id": "G3.3",
+          "viec": "Ký DA",
+          "thucHien": "THT, SPV",
+          "coQuan": "Không",
+          "thoaThuan": "DA Điều 3.1",
+          "canCu": "Luật 29/2023/QH15",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        }
+      ]
+    },
+    {
+      "so": 4,
+      "ten": "Góp vốn bổ sung và nộp hồ sơ PTA",
+      "chuTri": "THT nộp, SPV phối hợp",
+      "cong": "Có giấy tiếp nhận hồ sơ PTA hợp lệ; đặt cọc 10% trong 15 ngày làm việc sau đó",
+      "mocDeXuat": "31/5/2027",
+      "han": "2027-05-31",
+      "luuY": [
+        "Mốc 31/5/2027 rất sát: sau khi góp xong vốn ban đầu chỉ còn khoảng một tháng để gọi 40,5 triệu USD (thông báo tối thiểu 15 ngày làm việc) và điều chỉnh IRC, ERC."
+      ],
+      "viec": [
+        {
+          "id": "G4.1",
+          "viec": "Góp 40,5 triệu USD, điều chỉnh IRC ban đầu và ERC theo vốn mới",
+          "thucHien": "DECV 27,54 triệu, THT 12,96 triệu USD",
+          "coQuan": "Sở Tài chính, cơ quan đăng ký kinh doanh",
+          "thoaThuan": "JVA Điều 4.3: góp đủ trước khi nộp PTA",
+          "canCu": "NĐ 96/2026; Luật 59/2020",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": "",
+          "thuTuc": [
+            "TT-03",
+            "TT-04"
+          ]
+        },
+        {
+          "id": "G4.2",
+          "viec": "Hoàn thiện bộ hồ sơ PTA",
+          "thucHien": "THT và SPV. Bên THT gồm chứng từ GPMB, giao đất, nghĩa vụ tài chính đã hoàn thành",
+          "coQuan": "Cơ quan thuế xác nhận",
+          "thoaThuan": "DA Điều 3.2, 3.3",
+          "canCu": "Điều 57.5 NĐ 96/2026: phải có hợp đồng hoặc hợp đồng nguyên tắc chuyển nhượng; vốn chủ tối thiểu 20%, [Điều 9.2 Luật 29/2023](https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx)",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": "",
+          "thuTuc": [
+            "TT-05"
+          ]
+        },
+        {
+          "id": "G4.3",
+          "viec": "Nộp hồ sơ PTA",
+          "thucHien": "THT",
+          "coQuan": "Trung tâm Phục vụ hành chính công tiếp nhận, Sở Tài chính thụ lý",
+          "thoaThuan": "DA Điều 3.3: trong 4 tháng từ ngày DA có hiệu lực",
+          "canCu": "[Điều 41.1 Luật 29/2023](https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx); [Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57)",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": "",
+          "thuTuc": [
+            "TT-05"
+          ]
+        },
+        {
+          "id": "G4.4",
+          "viec": "Đặt cọc 10%, khoảng 285,1 tỷ đồng",
+          "thucHien": "SPV trả THT",
+          "coQuan": "Ngân hàng",
+          "thoaThuan": "DA Điều 2.5(a): 15 ngày làm việc sau khi nộp PTA",
+          "canCu": "Theo DA",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        }
+      ]
+    },
+    {
+      "so": 5,
+      "ten": "Nhận PTA, ký PTC và bàn giao",
+      "chuTri": "THT, SPV",
+      "cong": "PTC có hiệu lực, đã trả đợt hai, có biên bản bàn giao",
+      "mocDeXuat": "Theo ngày có PTA",
+      "han": null,
+      "luuY": [],
+      "viec": [
+        {
+          "id": "G5.1",
+          "viec": "Nhận PTA",
+          "thucHien": "THT, SPV",
+          "coQuan": "Chủ tịch UBND TP quyết định (nhánh A) hoặc Sở Tài chính (nhánh B)",
+          "thoaThuan": "DA Điều 3.3: trong 12 tháng từ ngày nộp",
+          "canCu": "[Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57)",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": "",
+          "thuTuc": [
+            "TT-05"
+          ]
+        },
+        {
+          "id": "G5.2",
+          "viec": "Ký PTC",
+          "thucHien": "THT, SPV",
+          "coQuan": "Không",
+          "thoaThuan": "DA Điều 3.4: 5 ngày từ PTA",
+          "canCu": "Mẫu Phụ lục X, [124/VBHN-BXD](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/124-vbhn-bxd.signed.pdf)",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        },
+        {
+          "id": "G5.3",
+          "viec": "Trả đợt hai 30%, khoảng 855,4 tỷ đồng, và VAT",
+          "thucHien": "SPV",
+          "coQuan": "Ngân hàng, cơ quan thuế",
+          "thoaThuan": "DA Điều 2.5: 15 ngày làm việc từ PTC",
+          "canCu": "Theo DA. Thuế suất: CHƯA XÁC MINH",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        },
+        {
+          "id": "G5.4",
+          "viec": "Bàn giao dự án thành phần",
+          "thucHien": "THT giao SPV",
+          "coQuan": "Không",
+          "thoaThuan": "DA Điều 3.6: 5 ngày làm việc sau khi trả đợt hai",
+          "canCu": "Theo DA",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        }
+      ]
+    },
+    {
+      "so": 6,
+      "ten": "Xin IRC dự án, GCN mới và thanh toán cuối",
+      "chuTri": "SPV",
+      "cong": "Có IRC dự án K2-HH1, GCN mới đứng tên SPV, thanh toán đủ",
+      "mocDeXuat": "Theo ngày có PTA",
+      "han": null,
+      "luuY": [],
+      "viec": [
+        {
+          "id": "G6.1",
+          "viec": "Cấp hoặc điều chỉnh IRC ghi nhận dự án K2-HH1",
+          "thucHien": "SPV; THT điều chỉnh IRC Starlake",
+          "coQuan": "Sở Tài chính",
+          "thoaThuan": "JVA Điều 3.1.2 và phần chậm IRC dự án",
+          "canCu": "NĐ 96/2026; [QĐ 1243/QĐ-TTPVHCC ngày 15/10/2026](https://luatvietnam.vn/dau-tu/quyet-dinh-1243-qd-ttpvhcc-ha-noi-2026-phe-duyet-quy-trinh-noi-bo-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-dau-tu-451387-d2.html)",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": "",
+          "thuTuc": [
+            "TT-03",
+            "TT-04"
+          ]
+        },
+        {
+          "id": "G6.2",
+          "viec": "Đăng ký đất đai, cấp GCN mới cho SPV",
+          "thucHien": "SPV; THT giao bản gốc GCN",
+          "coQuan": "Cơ quan đăng ký đất đai",
+          "thoaThuan": "DA Điều 3.7, 3.8: 6 tháng từ khi nhận đủ tài liệu",
+          "canCu": "Luật 31/2024/QH15; [Điều 42.3 Luật 29/2023](https://hethongphapluat.com/luat-kinh-doanh-bat-dong-san-2023/dieu-42). Có phải giao đất lại không: CHƯA XÁC MINH",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        },
+        {
+          "id": "G6.3",
+          "viec": "Trả đợt cuối 60%, khoảng 1.710,7 tỷ đồng, và VAT",
+          "thucHien": "SPV",
+          "coQuan": "Ngân hàng",
+          "thoaThuan": "DA Điều 2.5, 3.9: 15 ngày làm việc từ GCN mới",
+          "canCu": "Theo DA",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        }
+      ]
+    },
+    {
+      "so": 7,
+      "ten": "Triển khai xây dựng và kinh doanh",
+      "chuTri": "SPV; DECV là bên phát triển và nhà thầu theo hợp đồng",
+      "cong": "Khởi công, đủ điều kiện bán, nghiệm thu",
+      "mocDeXuat": "Sau PTC và bàn giao",
+      "han": null,
+      "luuY": [],
+      "viec": [
+        {
+          "id": "G7.1",
+          "viec": "Thẩm định BCNCKT, môi trường, PCCC",
+          "thucHien": "SPV",
+          "coQuan": "Cơ quan chuyên môn về xây dựng; Sở Nông nghiệp và Môi trường; Công an theo phân công",
+          "thoaThuan": "JVA Điều 9.2",
+          "canCu": "[Điều 27 Luật 135/2025](https://hethongphapluat.com/luat-xay-dung-2025/dieu-27); rà lại luật môi trường, PCCC sau 01/3/2027",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        },
+        {
+          "id": "G7.2",
+          "viec": "Ký hợp đồng DECV và khởi công",
+          "thucHien": "SPV, DECV",
+          "coQuan": "Cơ quan quản lý xây dựng; UBND phường",
+          "thoaThuan": "JVA Điều 9.6",
+          "canCu": "[Điều 43](https://hethongphapluat.com/luat-xay-dung-2025/dieu-43) và [Điều 48 Luật 135/2025](https://hethongphapluat.com/luat-xay-dung-2025/dieu-48); [Điều 167 Luật 59/2020](https://luatduonggia.vn/phap-luat/hop-dong-giao-dich-giua-cong-ty-co-phan-voi-nguoi-co-lien-quan-theo-quy-dinh-cua-phap-luat/)",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        },
+        {
+          "id": "G7.3",
+          "viec": "Bán hàng, nghiệm thu, bàn giao và vận hành",
+          "thucHien": "SPV",
+          "coQuan": "Cơ quan quản lý nhà cấp tỉnh; cơ quan đăng ký đất đai",
+          "thoaThuan": "JVA Điều 9.6",
+          "canCu": "Luật 48/2026/QH16 và Luật 56/2026/QH16 từ 01/7/2027",
+          "trangThai": "chua_cap_nhat",
+          "ghiChu": "",
+          "bangChung": ""
+        }
+      ]
+    }
+  ],
+  "jva": [
+    {
+      "id": "JVA-01",
+      "vanDe": "JVA nói THT chịu tiền sử dụng đất, trừ khi DA quy định khác; DA lại giao mọi khoản bổ sung cho SPV",
+      "lyDo": "Ngoại lệ trong DA làm mất bảo vệ của JVA",
+      "deXuat": "Trần tiền đất bổ sung, chia theo nguyên nhân, quyền dừng và hoàn cọc",
+      "mucDo": "Phải làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "JVA-02",
+      "vanDe": "Dự án sơ bộ trong IRC ban đầu, ví dụ tư vấn quản lý",
+      "lyDo": "Vốn thực tế dùng để đặt cọc mua dự án bất động sản",
+      "deXuat": "Mô tả đúng mục đích; hỏi Sở Tài chính trước; không kê khai dự án chỉ để giữ SPV",
+      "mucDo": "Phải làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "JVA-03",
+      "vanDe": "Góp đủ 40,5 triệu USD trước khi nộp hồ sơ",
+      "lyDo": "Vốn nằm chờ và đẩy ngày nộp sang sau 01/7/2027",
+      "deXuat": "Góp theo mốc, hoặc rút ngắn lịch góp vốn",
+      "mucDo": "Phải làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "JVA-04",
+      "vanDe": "Thời điểm đặt cọc lệch nhau: DA là 15 ngày làm việc sau khi nộp hồ sơ; đề xuất đầu tư là tháng 02/2027",
+      "lyDo": "Ảnh hưởng nhu cầu 14,5 triệu USD ban đầu",
+      "deXuat": "Thống nhất một mốc, ưu tiên sau khi hồ sơ được tiếp nhận hợp lệ",
+      "mucDo": "Phải làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "JVA-05",
+      "vanDe": "Hoàn cọc: JVA Điều 14.6 buộc THT hoàn đủ, không lãi, trong 15 ngày làm việc; DA chưa có quy định tương ứng cho trường hợp dừng dự án",
+      "lyDo": "SPV là bên ký DA cần quyền đòi trực tiếp",
+      "deXuat": "Đưa nguyên văn cơ chế vào DA",
+      "mucDo": "Phải làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "JVA-06",
+      "vanDe": "Hạn dừng lệch nhau: DA là 4 tháng để nộp và 12 tháng để có chấp thuận; JVA là 3 năm từ ERC",
+      "lyDo": "H1-HH1 mất khoảng 35 tháng",
+      "deXuat": "Thống nhất chuỗi thời hạn và quyền gia hạn",
+      "mucDo": "Phải làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "JVA-07",
+      "vanDe": "Thiếu nguồn cho 53,4 triệu USD và VAT",
+      "lyDo": "60% giá đến hạn 15 ngày làm việc sau khi có GCN mới",
+      "deXuat": "Cam kết tín dụng trước khi ký DA, hoặc giãn thanh toán",
+      "mucDo": "Phải làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "JVA-08",
+      "vanDe": "Cơ quan kiểm soát: JVA Rev3 ghi Ban kiểm soát; bảng tổng hợp của Yulchon ghi Ủy ban kiểm toán",
+      "lyDo": "Điều lệ và hồ sơ ERC sẽ sai nếu không thống nhất",
+      "deXuat": "Chọn một mô hình theo Điều 137 Luật 59/2020",
+      "mucDo": "Phải làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "JVA-09",
+      "vanDe": "Tỷ lệ của nhà đầu tư tài chính: JVA 25%, hai quy trình IRC và ERC nội bộ ghi 21%; vốn 13,75 hay 13,5 triệu USD",
+      "lyDo": "Mâu thuẫn trong hồ sơ nộp",
+      "deXuat": "Sửa hai quy trình theo 25% và 13,75 triệu USD",
+      "mucDo": "Phải làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "JVA-10",
+      "vanDe": "Hợp đồng DECV được chấp thuận nguyên tắc ngay trong JVA; phí 15%",
+      "lyDo": "Không thay thế chấp thuận theo Điều 167; có thể bị xem xét giá chuyển nhượng liên kết",
+      "deXuat": "Chấp thuận từng hợp đồng, có so sánh giá độc lập",
+      "mucDo": "Nên làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "JVA-11",
+      "vanDe": "Cam kết vốn ghi bằng USD",
+      "lyDo": "DECV đã nêu câu hỏi theo Điều 31 Luật 23/2026/QH16. Nội dung luật: CHƯA XÁC MINH",
+      "deXuat": "Luật sư xác nhận; điều lệ ghi bằng VND",
+      "mucDo": "Nên làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "JVA-12",
+      "vanDe": "Hồ sơ PTA cần hợp đồng hoặc hợp đồng nguyên tắc chuyển nhượng, nhưng DA chỉ cho ký PTC sau khi có PTA",
+      "lyDo": "Điều 57.5 NĐ 96/2026 yêu cầu tài liệu này. DA Điều 1.2 lại nói rõ DA không phải là hợp đồng chuyển nhượng",
+      "deXuat": "Bổ sung vào DA điều khoản hợp đồng nguyên tắc, hoặc ký riêng một hợp đồng nguyên tắc có điều kiện",
+      "mucDo": "Phải làm",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    }
+  ],
+  "quyetDinh": [
+    {
+      "id": "QD-01",
+      "viec": "Trình tự IRC và ERC",
+      "phuongAn": "A. IRC ban đầu trước, ERC sau, như JVA. B. ERC trước, IRC trong 12 tháng",
+      "khuyenNghi": "A có điều kiện: dự án sơ bộ phải có thật và nêu đúng việc đặt cọc. A tránh hạn 12 tháng của B. Chưa nộp khi chưa có ý kiến Sở Tài chính",
+      "ketQua": "",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "QD-02",
+      "viec": "Mốc nộp hồ sơ chuyển nhượng",
+      "phuongAn": "A. Trước 01/7/2027, phải góp vốn sớm. B. Giữ lịch tháng 7/2027, áp dụng luật mới",
+      "khuyenNghi": "A nếu đủ hồ sơ, chốt ngày 29/4/2027. Không nộp hồ sơ thiếu để kịp mốc",
+      "ketQua": "",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "QD-03",
+      "viec": "Tiền đất bổ sung",
+      "phuongAn": "A. SPV chịu hết, như DA. B. THT chịu. C. Chia theo nguyên nhân và ngưỡng",
+      "khuyenNghi": "C: khoản do kỳ trước hoặc do chính việc chuyển nhượng có trần và quyền dừng; khoản do SPV đổi quy hoạch thì SPV chịu",
+      "ketQua": "",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "QD-04",
+      "viec": "Góp 40,5 triệu USD",
+      "phuongAn": "A. Góp đủ trước khi nộp hồ sơ. B. Góp phần đủ chứng minh năng lực, phần còn lại theo mốc quyết định",
+      "khuyenNghi": "B nếu Sở Tài chính chấp nhận chứng minh bằng cam kết hoặc xác nhận ngân hàng",
+      "ketQua": "",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    }
+  ],
+  "ruiRo": [
+    {
+      "id": "RR-01",
+      "nhom": "Tài chính",
+      "ruiRo": "Thiếu nguồn trả giá chuyển nhượng",
+      "khaNang": "Cao",
+      "tacDong": "Rất lớn",
+      "tinhHuong": "Giá trong DA khoảng 108,4 triệu USD, chưa gồm VAT. Vốn cam kết 55 triệu USD, thiếu ít nhất 53,4 triệu USD, dồn vào đợt cuối 60%.",
+      "bienPhap": "Có cam kết tín dụng trước khi ký DA; đàm phán giãn đợt cuối hoặc gắn với giải ngân",
+      "phuTrach": "Tài chính DECV",
+      "canCu": "DA Điều 2.1, 2.5; JVA Điều 4.1",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-02",
+      "nhom": "Tài chính",
+      "ruiRo": "SPV chậm thanh toán và bị chấm dứt DA hoặc PTC",
+      "khaNang": "Trung bình",
+      "tacDong": "Rất lớn",
+      "tinhHuong": "Chậm quá 30 ngày làm việc thì THT được chấm dứt và phạt 8% phần giá chưa trả. Nếu trượt đợt cuối, mức phạt khoảng 136,9 tỷ đồng, chưa kể bồi thường.",
+      "bienPhap": "Đàm phán thời gian khắc phục dài hơn, trần bồi thường; dự phòng tín dụng",
+      "phuTrach": "Tài chính, Pháp chế DECV",
+      "canCu": "DA Điều 2.8, 7.1(f), 7.6(c)",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-03",
+      "nhom": "Tài chính",
+      "ruiRo": "Phát sinh tiền đất sau khi THT đã nộp đủ",
+      "khaNang": "Trung bình",
+      "tacDong": "Rất lớn",
+      "tinhHuong": "THT đã hoàn thành nghĩa vụ hiện tại. Khoản bổ sung về sau do SPV chịu, không có trần, phải chuyển trong 15 ngày từ khi nhận thông báo.",
+      "bienPhap": "Lấy xác nhận hoàn thành nghĩa vụ của cơ quan thuế; đặt trần và quyền dừng trong DA",
+      "phuTrach": "Tài chính, Pháp chế",
+      "canCu": "DA Điều 2.4(b), 2.4(c)",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-04",
+      "nhom": "Tài chính",
+      "ruiRo": "Vốn chủ sở hữu rơi xuống dưới 20% tổng vốn đầu tư",
+      "khaNang": "Cao",
+      "tacDong": "Lớn",
+      "tinhHuong": "Quy trình IRC ghi tổng vốn dự kiến 275 triệu USD. Vốn 55 triệu USD đúng bằng 20%, nên chỉ cần tổng vốn tăng là không còn đủ.",
+      "bienPhap": "Chốt lại tổng vốn gồm VAT và tiền đất; tính trước phương án tăng vốn",
+      "phuTrach": "Tài chính DECV",
+      "canCu": "[Điều 9.2 Luật 29/2023](https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx); [quy trình IRC 15/12/2026](https://drive.google.com/file/d/1yAVpZRXG31AEVvA2AsOmnmN0mqbq7-G4/view)",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-05",
+      "nhom": "Tài chính",
+      "ruiRo": "Nhà đầu tư tài chính không góp hoặc góp chậm",
+      "khaNang": "Trung bình",
+      "tacDong": "Rất lớn",
+      "tinhHuong": "Bên này góp 13,75 trong 14,5 triệu USD vốn ban đầu, tức gần 95%. Thiếu khoản này thì không đủ tiền đặt cọc khoảng 10,8 triệu USD.",
+      "bienPhap": "Nhận thư cam kết góp vốn khi ký JVA; có phương án thay thế nhà đầu tư",
+      "phuTrach": "DECV, Pháp chế",
+      "canCu": "JVA Điều 4.2, 13.1",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-06",
+      "nhom": "Tài chính",
+      "ruiRo": "Góp 40,5 triệu USD rồi vốn nằm chờ khi PTA kéo dài",
+      "khaNang": "Cao",
+      "tacDong": "Lớn",
+      "tinhHuong": "JVA buộc góp đủ trước khi nộp PTA. Tiền lệ H1-HH1 mất khoảng 35 tháng.",
+      "bienPhap": "Góp theo mốc nếu Sở Tài chính chấp nhận cam kết hoặc xác nhận ngân hàng",
+      "phuTrach": "Tài chính DECV và THT",
+      "canCu": "JVA Điều 4.3",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-07",
+      "nhom": "Tài chính",
+      "ruiRo": "Không thu hồi đủ tiền đặt cọc khi dừng dự án",
+      "khaNang": "Trung bình",
+      "tacDong": "Lớn",
+      "tinhHuong": "JVA buộc THT hoàn cọc trong 15 ngày làm việc khi các bên dừng dự án, nhưng DA không có trường hợp này. SPV ký DA, không phải bên ký JVA ban đầu.",
+      "bienPhap": "Đưa cơ chế hoàn cọc của JVA vào DA; cân nhắc bảo lãnh hoàn cọc",
+      "phuTrach": "Pháp chế DECV",
+      "canCu": "JVA Điều 14.6; DA Điều 7",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-08",
+      "nhom": "Tài chính",
+      "ruiRo": "Chênh lệch tỷ giá giữa vốn USD và giá VND",
+      "khaNang": "Trung bình",
+      "tacDong": "Trung bình",
+      "tinhHuong": "Vốn cam kết tính theo USD, giá và các đợt thanh toán của DA trả bằng VND.",
+      "bienPhap": "Chốt cách quy đổi trong JVA, điều lệ và dòng tiền; dự phòng tỷ giá",
+      "phuTrach": "Tài chính DECV",
+      "canCu": "JVA Điều 4.1; DA Điều 2.7",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-09",
+      "nhom": "IRC",
+      "ruiRo": "IRC ban đầu bị từ chối hoặc bị coi là kê khai không đúng",
+      "khaNang": "Trung bình",
+      "tacDong": "Rất lớn",
+      "tinhHuong": "JVA nêu dự án sơ bộ có thể là tư vấn quản lý, trong khi phần lớn vốn dùng để đặt cọc mua K2-HH1.",
+      "bienPhap": "Trình bày đúng mục đích dùng vốn; tham vấn Sở Tài chính trước, xem HD-07",
+      "phuTrach": "DECV",
+      "canCu": "JVA Điều 1, 3.1.2; Điều 39 NĐ 96/2026",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-10",
+      "nhom": "IRC",
+      "ruiRo": "Hồ sơ IRC sai số liệu so với JVA",
+      "khaNang": "Cao",
+      "tacDong": "Trung bình",
+      "tinhHuong": "Quy trình nội bộ ghi 21% và 13,5 triệu USD cho nhà đầu tư tài chính, JVA ghi 25% và 13,75 triệu USD.",
+      "bienPhap": "Sửa trước khi soạn hồ sơ, xem HD-06",
+      "phuTrach": "Phát triển kinh doanh DECV",
+      "canCu": "[quy trình IRC 15/12/2026](https://drive.google.com/file/d/1yAVpZRXG31AEVvA2AsOmnmN0mqbq7-G4/view); JVA Điều 4.1",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-11",
+      "nhom": "IRC",
+      "ruiRo": "Chậm điều chỉnh IRC ban đầu khi tăng vốn 40,5 triệu USD",
+      "khaNang": "Cao",
+      "tacDong": "Lớn",
+      "tinhHuong": "Phải xong trước khi nộp PTA. Nếu gọi vốn, điều chỉnh IRC và ERC làm lần lượt từ 29/4/2027 thì đến khoảng 07/6/2027 mới xong, quá mốc 31/5/2027. Có thể thêm 10 ngày làm việc nếu phải đăng ký góp vốn, xem CXM-10.",
+      "bienPhap": "Làm hồ sơ điều chỉnh IRC song song với gọi vốn, xong khoảng 27/5/2027. Quy trình: [TT-03](#thutuc/TT-03), [TT-04](#thutuc/TT-04)",
+      "phuTrach": "DECV, SPV",
+      "canCu": "JVA Điều 4.3",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-12",
+      "nhom": "IRC",
+      "ruiRo": "Có PTA nhưng chậm IRC dự án",
+      "khaNang": "Trung bình",
+      "tacDong": "Lớn",
+      "tinhHuong": "Quá 3 năm từ ERC mà chưa có PTA hoặc IRC dự án thì các cổ đông phải bàn việc chấm dứt JVA.",
+      "bienPhap": "Hỏi trước thành phần hồ sơ; nộp ngay sau PTA",
+      "phuTrach": "SPV",
+      "canCu": "JVA Điều 3.1.2 và phần chấm dứt",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-13",
+      "nhom": "ERC",
+      "ruiRo": "Cổ đông góp vốn quá hạn 90 ngày từ ERC",
+      "khaNang": "Trung bình",
+      "tacDong": "Lớn",
+      "tinhHuong": "Phải đăng ký giảm vốn và thay đổi tỷ lệ; hồ sơ IRC và PTA lệch theo.",
+      "bienPhap": "Chỉ nhận ERC khi các bên sẵn sàng chuyển tiền; theo mốc 80 ngày của JVA",
+      "phuTrach": "DECV, THT, nhà đầu tư tài chính",
+      "canCu": "Điều 113 Luật 59/2020; JVA Điều 4.2",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-14",
+      "nhom": "ERC",
+      "ruiRo": "ERC và điều lệ ghi sai cơ cấu quản trị",
+      "khaNang": "Cao",
+      "tacDong": "Trung bình",
+      "tinhHuong": "Quy trình ERC ghi Ủy ban kiểm toán, JVA Rev3 ghi Ban kiểm soát.",
+      "bienPhap": "Chọn một mô hình theo Điều 137 Luật 59/2020 trước khi ký JVA",
+      "phuTrach": "Pháp chế DECV",
+      "canCu": "[quy trình ERC 15/12/2026](https://drive.google.com/file/d/1L3zFf_U1o1qTOKIS9mrFDjzrCwLUKbux/view); JVA Điều 5",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-15",
+      "nhom": "ERC",
+      "ruiRo": "Bị yêu cầu bổ sung về ngành nghề, tiếp cận thị trường hoặc chủ sở hữu hưởng lợi",
+      "khaNang": "Trung bình",
+      "tacDong": "Trung bình",
+      "tinhHuong": "Nhà đầu tư tài chính chưa xác định, nên chưa kê khai được chủ sở hữu hưởng lợi.",
+      "bienPhap": "Thu thập hồ sơ và hợp pháp hóa lãnh sự ngay sau khi chốt nhà đầu tư",
+      "phuTrach": "DECV, nhà đầu tư tài chính",
+      "canCu": "NĐ 168/2025, NĐ 296/2026; JVA Điều 9",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-16",
+      "nhom": "PTA",
+      "ruiRo": "Nộp hồ sơ PTA sai tuyến",
+      "khaNang": "Cao nếu không sửa lưu đồ",
+      "tacDong": "Lớn",
+      "tinhHuong": "Hồ sơ bị trả lại, mất thời gian ngay trước mốc 01/7/2027.",
+      "bienPhap": "Dùng tuyến tại HD-01; có văn bản xác nhận theo HD-02",
+      "phuTrach": "THT, Pháp chế DECV",
+      "canCu": "[Điều 41.1 Luật 29/2023](https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx); [Điều 51.7](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf) và [Điều 34.2 Luật 143/2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf)",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-17",
+      "nhom": "PTA",
+      "ruiRo": "Hồ sơ PTA thiếu hợp đồng hoặc hợp đồng nguyên tắc chuyển nhượng",
+      "khaNang": "Cao",
+      "tacDong": "Lớn",
+      "tinhHuong": "Điều 57.5 yêu cầu tài liệu này trong hồ sơ, còn DA chỉ cho ký PTC sau khi có PTA. Hồ sơ có thể bị coi là chưa hợp lệ.",
+      "bienPhap": "Hỏi Sở Tài chính DA có được chấp nhận không; nếu không, ký thêm hợp đồng nguyên tắc",
+      "phuTrach": "Pháp chế DECV, THT",
+      "canCu": "[Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57); DA Điều 1.2, 3.4",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-18",
+      "nhom": "PTA",
+      "ruiRo": "Hồ sơ PTA hợp lệ không kịp nộp trước 01/7/2027",
+      "khaNang": "Cao",
+      "tacDong": "Lớn",
+      "tinhHuong": "Phải làm lại theo luật mới. Phạm vi chuyển tiếp với hồ sơ tuyến đầu tư: CHƯA XÁC MINH.",
+      "bienPhap": "Chuẩn bị song song danh mục theo luật mới; quyết định ngày 29/4/2027",
+      "phuTrach": "Pháp chế DECV, THT",
+      "canCu": "Điều 63.4 Luật 48/2026/QH16",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-19",
+      "nhom": "PTA",
+      "ruiRo": "Không có PTA trong 12 tháng theo DA",
+      "khaNang": "Trung bình",
+      "tacDong": "Lớn",
+      "tinhHuong": "DA cho phép chấm dứt nếu lỗi thuộc một bên. Chậm do cơ quan nhà nước chưa được quy định rõ.",
+      "bienPhap": "Thêm quyền gia hạn và hoàn cọc khi chậm không do lỗi các bên",
+      "phuTrach": "Pháp chế DECV",
+      "canCu": "DA Điều 3.3, 7.1(d), 7.2(c)",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "RR-20",
+      "nhom": "PTA",
+      "ruiRo": "Giao dịch phải thông báo tập trung kinh tế nhưng bị bỏ sót",
+      "khaNang": "Trung bình",
+      "tacDong": "Lớn",
+      "tinhHuong": "Không được thực hiện giao dịch trước khi có kết quả, có thể phải dời ERC.",
+      "bienPhap": "Có ý kiến luật sư trước khi ký JVA",
+      "phuTrach": "Tài chính, luật sư",
+      "canCu": "JVA Điều 3; NQ 66.18/2026/NQ-CP",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    }
+  ],
+  "chuaXacMinh": [
+    {
+      "id": "CXM-01",
+      "noiDung": "SPV có phải làm lại thủ tục giao đất, nộp thêm tiền đất không, dù THT đã nộp đủ 2.320 tỷ đồng",
+      "anhHuong": "Giá và khả thi giao dịch",
+      "cachXacMinh": "Văn bản của cơ quan đất đai và thuế",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "CXM-02",
+      "noiDung": "Hồ sơ PTA đi khoản 8 (mã 1.009644) hay khoản 11 (mã 1.009647) của Điều 57 NĐ 96/2026",
+      "anhHuong": "Hồ sơ và thời hạn",
+      "cachXacMinh": "Văn bản của Sở Tài chính",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "CXM-03",
+      "noiDung": "Điều 63.4 Luật 48/2026 có bao gồm hồ sơ theo tuyến đầu tư hay không",
+      "anhHuong": "Giá trị của mốc 01/7/2027",
+      "cachXacMinh": "Bản gốc luật, ý kiến Sở Tài chính",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "CXM-04",
+      "noiDung": "GCN và tình trạng thế chấp của K2-HH1",
+      "anhHuong": "Điều kiện chuyển nhượng",
+      "cachXacMinh": "Hồ sơ gốc của THT",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "CXM-05",
+      "noiDung": "Đặt cọc bằng vốn góp khi mới có IRC ban đầu hoặc chưa có IRC",
+      "anhHuong": "Thời điểm trả cọc",
+      "cachXacMinh": "Sở Tài chính, ngân hàng mở tài khoản vốn",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "CXM-06",
+      "noiDung": "ĐTM và giấy phép môi trường",
+      "anhHuong": "Tiến độ Giai đoạn 7",
+      "cachXacMinh": "Phân loại theo quy mô sau 01/3/2027",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "CXM-07",
+      "noiDung": "Thuế TNDN, GTGT của giao dịch",
+      "anhHuong": "Giá ròng",
+      "cachXacMinh": "Ý kiến tư vấn thuế",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "CXM-08",
+      "noiDung": "Thời gian và miễn trừ tập trung kinh tế",
+      "anhHuong": "Ngày thực hiện giao dịch",
+      "cachXacMinh": "Luật Cạnh tranh, Ủy ban Cạnh tranh Quốc gia",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "CXM-09",
+      "noiDung": "Phân quyền nội bộ của DECV, THT, Daewoo E&C",
+      "anhHuong": "Hiệu lực chữ ký",
+      "cachXacMinh": "Điều lệ, quy chế, ERC hiện hành",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "CXM-10",
+      "noiDung": "Đợt góp 40,5 triệu USD có phải đăng ký góp vốn, mua cổ phần (mã 1.009729) trước không. Phụ thuộc nhà đầu tư tài chính được tính là trong nước hay nước ngoài",
+      "anhHuong": "Thêm 10 ngày làm việc trước khi nộp PTA",
+      "cachXacMinh": "ERC, IRC của ba cổ đông và ý kiến Sở Tài chính",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    },
+    {
+      "id": "CXM-11",
+      "noiDung": "Sau PTA, SPV xin IRC mới cho K2-HH1 hay điều chỉnh IRC ban đầu",
+      "anhHuong": "Hồ sơ và thời hạn Giai đoạn 6",
+      "cachXacMinh": "Văn bản của Sở Tài chính",
+      "trangThai": "chua_cap_nhat",
+      "ghiChu": ""
+    }
+  ],
+  "kyHoSo": [
+    {
+      "phapNhan": "THT",
+      "dungTen": "Hồ sơ chuyển nhượng, điều chỉnh dự án Starlake, thông báo khách hàng, nghĩa vụ đất trước bàn giao; ký DA và hợp đồng chuyển nhượng với tư cách bên chuyển nhượng",
+      "nguoiKy": "Tổng Giám đốc THT, hoặc người được ủy quyền bằng văn bản",
+      "khongDuoc": "Ký thay SPV hoặc DECV"
+    },
+    {
+      "phapNhan": "DECV",
+      "dungTen": "JVA; hồ sơ nhà đầu tư trong IRC ban đầu; hồ sơ cổ đông sáng lập; hợp đồng DECV với tư cách nhà thầu",
+      "nguoiKy": "Tổng Giám đốc DECV, hoặc người được ủy quyền bằng văn bản",
+      "khongDuoc": "Ký hồ sơ dự án với tư cách chủ đầu tư"
+    },
+    {
+      "phapNhan": "Nhà đầu tư tài chính",
+      "dungTen": "JVA; đồng đứng tên IRC ban đầu; hồ sơ cổ đông sáng lập",
+      "nguoiKy": "Người đại diện hợp pháp, giấy tờ nước ngoài hợp pháp hóa nếu cần",
+      "khongDuoc": "Tham gia điều hành hằng ngày"
+    },
+    {
+      "phapNhan": "SPV",
+      "dungTen": "DA; hồ sơ bên nhận chuyển nhượng; IRC dự án; đất, thẩm định, khởi công, bán hàng",
+      "nguoiKy": "Người đại diện theo pháp luật của SPV",
+      "khongDuoc": "Triển khai trước khi có quyết định chuyển nhượng và quyền về đất"
+    },
+    {
+      "phapNhan": "Daewoo E&C",
+      "dungTen": "Phê duyệt cấp tập đoàn nếu quy chế yêu cầu",
+      "nguoiKy": "Theo phân quyền của công ty mẹ",
+      "khongDuoc": "Đứng tên hồ sơ của DECV, THT hoặc SPV"
+    }
+  ],
+  "hienTrang": [
+    {
+      "noiDung": "Giải phóng mặt bằng",
+      "tinhTrang": "Đã hoàn thành",
+      "soLieu": "Chưa có số văn bản. Phụ lục 2 của DA còn để trống."
+    },
+    {
+      "noiDung": "Quyết định giao đất cho THT",
+      "tinhTrang": "Đã có",
+      "soLieu": "QĐ 3683/QĐ-UBND ngày 07/7/2025, giao 69.361,2 m², theo dự thảo DA"
+    },
+    {
+      "noiDung": "Nghĩa vụ tài chính về đất",
+      "tinhTrang": "Đã hoàn thành",
+      "soLieu": "Thông báo 20315/TB-HAN-QLD ngày 07/5/2026; đã nộp 2.320.088.995.051 VND, theo dự thảo DA Điều 2.4"
+    },
+    {
+      "noiDung": "GCN và thế chấp của lô K2-HH1",
+      "tinhTrang": "Chưa xác nhận",
+      "soLieu": "Cần có trước khi nộp hồ sơ chuyển nhượng, xem HD-04"
+    }
+  ],
+  "nguonHienTrang": "Trang Phan xác nhận ngày 28/12/2026. Số văn bản lấy từ dự thảo DA, chưa đối chiếu bản gốc.",
+  "thuTuc": [
+    {
+      "id": "TT-01",
+      "ten": "Cấp IRC lần đầu cho dự án sơ bộ",
+      "giaiDoan": "Giai đoạn 2",
+      "thoiHan": "10 ngày làm việc",
+      "tomTat": [
+        [
+          "Khi nào làm",
+          "Sau khi ký JVA, trước khi lập SPV (JVA Điều 3.1.2)"
+        ],
+        [
+          "Đứng tên",
+          "DECV, THT và nhà đầu tư tài chính cùng đứng tên. DECV chủ trì soạn"
+        ],
+        [
+          "Nơi nộp",
+          "Chi nhánh Trung tâm Phục vụ hành chính công Hà Nội, bưu chính, hoặc trực tuyến trên Cổng Dịch vụ công quốc gia, Hệ thống thông tin quốc gia về đầu tư"
+        ],
+        [
+          "Cơ quan cấp",
+          "Sở Tài chính Hà Nội, vì dự án nằm ngoài khu công nghiệp, khu công nghệ cao. [Khoản 2 Điều 27 Luật 143/2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf)"
+        ],
+        [
+          "Mã thủ tục, phí",
+          "1.009664, không thu phí"
+        ],
+        [
+          "Kết quả",
+          "IRC ban đầu, có mã số dự án, ghi vốn điều lệ ban đầu 14,5 triệu USD theo JVA Điều 4.2"
+        ]
+      ],
+      "buoc": [
+        {
+          "viec": "Chốt nội dung dự án sơ bộ, ngành nghề, địa điểm, vốn và tiến độ góp vốn",
+          "ben": "DECV, THT, nhà đầu tư tài chính",
+          "coQuan": "Không",
+          "thoiHan": "Trước khi kê khai",
+          "canCu": "JVA Điều 3.1.2; [Khoản 1 Điều 26 Luật 143/2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf)"
+        },
+        {
+          "viec": "Kê khai thông tin dự án trên Hệ thống thông tin quốc gia về đầu tư",
+          "ben": "DECV thay mặt ba bên",
+          "coQuan": "Hệ thống thông tin quốc gia về đầu tư",
+          "thoiHan": "Trước khi nộp hồ sơ",
+          "canCu": "[Khoản 1 Điều 41 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-41)"
+        },
+        {
+          "viec": "Nộp 01 bộ hồ sơ",
+          "ben": "Ba bên ký, DECV nộp",
+          "coQuan": "Chi nhánh Trung tâm Phục vụ hành chính công Hà Nội",
+          "thoiHan": "Trong 10 ngày làm việc từ ngày kê khai. Quá hạn thì bản kê khai hết hiệu lực",
+          "canCu": "[Khoản 1 Điều 39 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-39); [Khoản 1 Điều 41 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-41)"
+        },
+        {
+          "viec": "Kiểm tra hồ sơ, yêu cầu bổ sung nếu thiếu",
+          "ben": "Ba bên bổ sung",
+          "coQuan": "Sở Tài chính",
+          "thoiHan": "Thông báo trong 5 ngày làm việc, quy định cho hồ sơ nộp trực tuyến",
+          "canCu": "[Điều 43 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-43)"
+        },
+        {
+          "viec": "Xét điều kiện, lấy ý kiến cơ quan liên quan nếu cần, cấp IRC",
+          "ben": "Theo dõi và giải trình",
+          "coQuan": "Sở Tài chính",
+          "thoiHan": "10 ngày làm việc từ khi nhận hồ sơ hợp lệ",
+          "canCu": "[Khoản 3 Điều 39 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-39); [QĐ 1243/QĐ-TTPVHCC](https://luatvietnam.vn/dau-tu/quyet-dinh-1243-qd-ttpvhcc-ha-noi-2026-phe-duyet-quy-trinh-noi-bo-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-dau-tu-451387-d2.html)"
+        },
+        {
+          "viec": "Nhận IRC và chuyển sang lập SPV",
+          "ben": "DECV",
+          "coQuan": "Chi nhánh Trung tâm Phục vụ hành chính công Hà Nội",
+          "thoiHan": "Theo giấy hẹn",
+          "canCu": "[Khoản 2 Điều 72 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-72)"
+        }
+      ],
+      "hoSo": [
+        "Văn bản đề nghị thực hiện dự án, có cam kết chịu chi phí và rủi ro nếu không được chấp thuận (Mẫu I.1.1)",
+        "Tài liệu tư cách pháp lý của DECV, THT và nhà đầu tư tài chính",
+        "Tài liệu năng lực tài chính: báo cáo tài chính 2 năm gần nhất, hoặc cam kết hỗ trợ của công ty mẹ hay tổ chức tài chính, hoặc bảo lãnh, hoặc tài liệu khác",
+        "Đề xuất dự án đầu tư (Mẫu I.1.3)",
+        "Giấy tờ chứng minh quyền sử dụng địa điểm, ví dụ hợp đồng thuê trụ sở",
+        "Giải trình công nghệ, hợp đồng BCC: chỉ nộp nếu thuộc diện"
+      ],
+      "canCu": [
+        {
+          "vanBan": "[Điều 19, 20, 26, 27 Luật 143/2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf)",
+          "noiDung": "Lập tổ chức kinh tế; tổ chức có trên 50% vốn nước ngoài làm thủ tục như nhà đầu tư nước ngoài; dự án phải có IRC; Sở Tài chính cấp",
+          "hieuLuc": "01/3/2026"
+        },
+        {
+          "vanBan": "[Khoản 1 Điều 32 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-32)",
+          "noiDung": "Thành phần hồ sơ",
+          "hieuLuc": "31/3/2026"
+        },
+        {
+          "vanBan": "[Điều 39 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-39)",
+          "noiDung": "Nơi nộp, điều kiện cấp, thời hạn 10 ngày làm việc",
+          "hieuLuc": "31/3/2026"
+        },
+        {
+          "vanBan": "[Điều 41 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-41), [Điều 43 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-43)",
+          "noiDung": "Kê khai trực tuyến, thông báo bổ sung hồ sơ",
+          "hieuLuc": "31/3/2026"
+        },
+        {
+          "vanBan": "TT 55/2026/TT-BTC ngày 15/5/2026",
+          "noiDung": "Biểu mẫu. Đọc qua QĐ 1243",
+          "hieuLuc": "Ngày hiệu lực: CHƯA XÁC MINH"
+        },
+        {
+          "vanBan": "[QĐ 1243/QĐ-TTPVHCC](https://luatvietnam.vn/dau-tu/quyet-dinh-1243-qd-ttpvhcc-ha-noi-2026-phe-duyet-quy-trinh-noi-bo-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-dau-tu-451387-d2.html) ngày 15/10/2026",
+          "noiDung": "Quy trình tại Hà Nội: tiếp nhận 1/4 ngày, phân công 1/4 ngày, thụ lý 7 đến 8 ngày, phê duyệt 1 đến 2 ngày, phát hành 1/2 ngày",
+          "hieuLuc": "15/10/2026"
+        }
+      ],
+      "luuY": [
+        "Mô tả dự án sơ bộ phải đúng với mục đích dùng vốn thật. JVA nêu ví dụ tư vấn quản lý, trong khi phần lớn vốn dùng để đặt cọc K2-HH1. Tham vấn Sở Tài chính trước, xem HD-07.",
+        "Có thể lập ERC trước rồi xin IRC trong 12 tháng ([khoản 1, 3, 4 Điều 72 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-72)), nhưng JVA đang chọn IRC trước."
+      ]
+    },
+    {
+      "id": "TT-02",
+      "ten": "Lập SPV và cấp ERC",
+      "giaiDoan": "Giai đoạn 2 và 3",
+      "thoiHan": "2 đến 3 ngày làm việc",
+      "tomTat": [
+        [
+          "Khi nào làm",
+          "Ngay sau khi có IRC ban đầu"
+        ],
+        [
+          "Đứng tên",
+          "Các cổ đông sáng lập DECV, THT, nhà đầu tư tài chính. Người đại diện theo pháp luật của SPV ký giấy đề nghị"
+        ],
+        [
+          "Nơi nộp",
+          "Cổng thông tin quốc gia về đăng ký doanh nghiệp, bằng tài khoản định danh điện tử"
+        ],
+        [
+          "Cơ quan cấp",
+          "Cơ quan đăng ký kinh doanh cấp tỉnh tại Hà Nội, nơi SPV đặt trụ sở chính"
+        ],
+        [
+          "Thời hạn",
+          "2 ngày làm việc tại Hà Nội từ 01/7/2026 ([Điều 6.1 NQ 12/2026/NQ-HĐND Hà Nội](https://luatvietnam.vn/doanh-nghiep/nghi-quyet-12-2026-nq-hdnd-ha-noi-dieu-chinh-thu-tuc-hanh-chinh-dang-ky-doanh-nghiep-436892-d2.html)), thay cho 3 ngày làm việc theo [Điều 26.5 Luật 59/2020](https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Doanh-nghiep-so-59-2020-QH14-427301.aspx)"
+        ],
+        [
+          "Kết quả",
+          "ERC của công ty cổ phần, có ngành kinh doanh bất động sản"
+        ]
+      ],
+      "buoc": [
+        {
+          "viec": "Thông qua điều lệ, danh sách cổ đông, người đại diện, ngành nghề, trụ sở",
+          "ben": "DECV, THT, nhà đầu tư tài chính",
+          "coQuan": "Không",
+          "thoiHan": "Song song với hồ sơ IRC",
+          "canCu": "[Điều 22 Luật 59/2020](https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Doanh-nghiep-so-59-2020-QH14-427301.aspx); JVA Điều 3.1.2, 3.2, 5"
+        },
+        {
+          "viec": "Xác định chủ sở hữu hưởng lợi của từng cổ đông",
+          "ben": "Từng cổ đông cung cấp",
+          "coQuan": "Không",
+          "thoiHan": "Trước khi nộp",
+          "canCu": "[Điều 17, 18 NĐ 168/2025](https://luatminhnguyen.com.vn/nghi-dinh-so-168-2025-nd-cp-ve-dang-ky-doanh-nghiep), thay bởi [NĐ 296/2026](https://congbaocdn.chinhphu.vn/180507251028987904/2026/8/6/470177-1785986982_v1_1786011235_signed.pdf)"
+        },
+        {
+          "viec": "Nộp hồ sơ và lệ phí qua mạng",
+          "ben": "Người đại diện hoặc người được ủy quyền",
+          "coQuan": "Cơ quan đăng ký kinh doanh cấp tỉnh tại Hà Nội",
+          "thoiHan": "Sau khi có IRC",
+          "canCu": "[Điều 31, 38, 39 NĐ 168/2025](https://luatminhnguyen.com.vn/nghi-dinh-so-168-2025-nd-cp-ve-dang-ky-doanh-nghiep)"
+        },
+        {
+          "viec": "Xét hồ sơ, cấp ERC hoặc yêu cầu bổ sung một lần bằng văn bản",
+          "ben": "SPV bổ sung nếu có",
+          "coQuan": "Cơ quan đăng ký kinh doanh cấp tỉnh tại Hà Nội",
+          "thoiHan": "2 ngày làm việc. Được bổ sung trong 60 ngày, quá hạn thì hồ sơ bị hủy",
+          "canCu": "[Điều 6.1 NQ 12/2026/NQ-HĐND Hà Nội](https://luatvietnam.vn/doanh-nghiep/nghi-quyet-12-2026-nq-hdnd-ha-noi-dieu-chinh-thu-tuc-hanh-chinh-dang-ky-doanh-nghiep-436892-d2.html); [Điều 32 NĐ 168/2025](https://luatminhnguyen.com.vn/nghi-dinh-so-168-2025-nd-cp-ve-dang-ky-doanh-nghiep)"
+        },
+        {
+          "viec": "Công bố nội dung đăng ký doanh nghiệp",
+          "ben": "SPV",
+          "coQuan": "Cổng thông tin quốc gia về đăng ký doanh nghiệp",
+          "thoiHan": "Nội dung được đăng công khai 30 ngày",
+          "canCu": "[Điều 32 Luật 59/2020](https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Doanh-nghiep-so-59-2020-QH14-427301.aspx)"
+        },
+        {
+          "viec": "Mở tài khoản vốn đầu tư trực tiếp và góp 14,5 triệu USD",
+          "ben": "SPV và ba cổ đông",
+          "coQuan": "Ngân hàng được phép",
+          "thoiHan": "Chậm nhất 80 ngày từ ERC theo JVA, 90 ngày theo luật",
+          "canCu": "[Khoản 1 Điều 113 Luật 59/2020](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-113); [TT 38/2026/TT-NHNN](https://www.ey.com/content/dam/ey-unified-site/ey-com/vi-vn/technical/tax/documents/ey-vn-vietnam-reshapes-foreign-investment-funding-under-circular-38.pdf); JVA Điều 3.3, 4.2"
+        }
+      ],
+      "hoSo": [
+        "Giấy đề nghị đăng ký doanh nghiệp công ty cổ phần (Mẫu số 4)",
+        "Danh sách cổ đông sáng lập và cổ đông là nhà đầu tư nước ngoài",
+        "Danh sách chủ sở hữu hưởng lợi (Mẫu số 10)",
+        "Bản sao giấy tờ pháp lý của cổ đông, người đại diện theo pháp luật và người đại diện theo ủy quyền; văn bản cử người đại diện",
+        "Bản sao IRC ban đầu",
+        "Văn bản ủy quyền nộp hồ sơ, nếu có",
+        "Điều lệ: tại Hà Nội không phải nộp từ 01/7/2026, nhưng SPV vẫn phải lập, ký, lưu giữ và chịu trách nhiệm"
+      ],
+      "canCu": [
+        {
+          "vanBan": "[Điều 22, 26, 27, 32 Luật 59/2020](https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Doanh-nghiep-so-59-2020-QH14-427301.aspx)",
+          "noiDung": "Hồ sơ công ty cổ phần, trình tự, điều kiện cấp, công bố",
+          "hieuLuc": "01/01/2021, sửa bởi Luật 76/2025 từ 01/7/2025"
+        },
+        {
+          "vanBan": "[Điều 113 Luật 59/2020](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-113)",
+          "noiDung": "Góp đủ trong 90 ngày. Nếu không đủ, điều chỉnh vốn điều lệ trong 30 ngày tiếp theo",
+          "hieuLuc": "01/01/2021, sửa bởi Luật 76/2025 từ 01/7/2025"
+        },
+        {
+          "vanBan": "[Điều 24, 31 đến 34, 38, 39 NĐ 168/2025](https://luatminhnguyen.com.vn/nghi-dinh-so-168-2025-nd-cp-ve-dang-ky-doanh-nghiep)",
+          "noiDung": "Hồ sơ, tiếp nhận, bổ sung, đăng ký qua mạng",
+          "hieuLuc": "01/7/2025, sửa bởi NĐ 296/2026 từ 23/7/2026"
+        },
+        {
+          "vanBan": "[Điều 4 và 6 NQ 12/2026/NQ-HĐND Hà Nội](https://luatvietnam.vn/doanh-nghiep/nghi-quyet-12-2026-nq-hdnd-ha-noi-dieu-chinh-thu-tuc-hanh-chinh-dang-ky-doanh-nghiep-436892-d2.html)",
+          "noiDung": "Bỏ nộp điều lệ, rút thời hạn còn 2 ngày làm việc",
+          "hieuLuc": "01/7/2026"
+        },
+        {
+          "vanBan": "[TT 121/2026/TT-BTC](https://luatvietnam.vn/tin-van-ban-moi/thong-tu-121-2026-btc-tu-21-8-2026-thay-the-9-bieu-mau-dang-ky-doanh-nghiep-186-111792-article.html)",
+          "noiDung": "Mẫu số 4, 10 và 12 mới",
+          "hieuLuc": "21/8/2026"
+        },
+        {
+          "vanBan": "[Điều 72 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-72)",
+          "noiDung": "Thứ tự IRC và ERC của tổ chức kinh tế do nhà đầu tư nước ngoài lập",
+          "hieuLuc": "31/3/2026"
+        },
+        {
+          "vanBan": "[TT 38/2026/TT-NHNN](https://www.ey.com/content/dam/ey-unified-site/ey-com/vi-vn/technical/tax/documents/ey-vn-vietnam-reshapes-foreign-investment-funding-under-circular-38.pdf)",
+          "noiDung": "Mở và dùng tài khoản vốn đầu tư. Đọc qua bản tin của EY",
+          "hieuLuc": "18/8/2026"
+        }
+      ],
+      "luuY": [
+        "NQ 12/2026 không nói riêng về công ty có vốn nước ngoài. Có áp dụng 2 ngày làm việc và bỏ nộp điều lệ cho SPV không: CHƯA XÁC MINH. Khi lập lịch nên tính 3 ngày làm việc và chuẩn bị sẵn điều lệ.",
+        "Quy trình ERC nội bộ ngày 15/12/2026 vẫn liệt kê điều lệ trong hồ sơ nộp và ghi Ủy ban kiểm toán thay vì Ban kiểm soát, xem HD-06."
+      ]
+    },
+    {
+      "id": "TT-03",
+      "ten": "Điều chỉnh IRC",
+      "giaiDoan": "Giai đoạn 4 và 6",
+      "thoiHan": "3 hoặc 7 ngày làm việc",
+      "tomTat": [
+        [
+          "Nơi nộp",
+          "Chi nhánh Trung tâm Phục vụ hành chính công Hà Nội, bưu chính, hoặc trực tuyến trên Cổng Dịch vụ công quốc gia, Hệ thống thông tin quốc gia về đầu tư"
+        ],
+        [
+          "Cơ quan cấp",
+          "Sở Tài chính Hà Nội"
+        ],
+        [
+          "Mã thủ tục, phí",
+          "1.009647, không thu phí"
+        ],
+        [
+          "Kết quả",
+          "IRC điều chỉnh (Mẫu I.2.7)"
+        ]
+      ],
+      "truongHop": [
+        [
+          "Tăng vốn từ 14,5 lên 55 triệu USD, trước khi nộp PTA",
+          "SPV, là nhà đầu tư của dự án sơ bộ từ ngày có ERC",
+          "7 ngày làm việc",
+          "[Khoản 2 Điều 56 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-56); JVA Điều 4.3"
+        ],
+        [
+          "Điều chỉnh IRC Starlake khi chuyển nhượng K2-HH1, nếu PTA đi nhánh B",
+          "THT",
+          "7 ngày làm việc. Đây chính là kết quả PTA của nhánh B",
+          "[Khoản 11 Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57); [Khoản 2 Điều 56 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-56)"
+        ],
+        [
+          "Ghi nhận dự án K2-HH1 cho SPV sau PTA",
+          "SPV",
+          "Nhánh A có thể theo [khoản 1 Điều 38 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-38), 5 ngày làm việc. Áp dụng cho phần dự án chuyển nhượng hay phải xin IRC mới: CHƯA XÁC MINH",
+          "JVA Điều 3.1.2"
+        ],
+        [
+          "Chỉ đổi tên dự án, tên nhà đầu tư, tiến độ hoặc thời hạn",
+          "Nhà đầu tư ghi trên IRC",
+          "3 ngày làm việc",
+          "[Khoản 1 Điều 56 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-56)"
+        ]
+      ],
+      "buoc": [
+        {
+          "viec": "Đại hội đồng cổ đông thông qua tăng vốn và điều chỉnh dự án",
+          "ben": "SPV",
+          "coQuan": "Không",
+          "thoiHan": "Cùng lúc với thông báo gọi vốn",
+          "canCu": "JVA Điều 4.3, 5.5"
+        },
+        {
+          "viec": "Kiểm tra có phải đăng ký góp vốn, mua cổ phần trước không (mã 1.009729)",
+          "ben": "SPV, DECV, THT",
+          "coQuan": "Sở Tài chính",
+          "thoiHan": "10 ngày làm việc nếu phải làm",
+          "canCu": "[Khoản 3 Điều 21 Luật 143/2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf); [Điều 76 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-76)"
+        },
+        {
+          "viec": "Kê khai nội dung điều chỉnh trên Hệ thống thông tin quốc gia về đầu tư",
+          "ben": "SPV",
+          "coQuan": "Hệ thống thông tin quốc gia về đầu tư",
+          "thoiHan": "Trước khi nộp hồ sơ",
+          "canCu": "[Khoản 1 Điều 41 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-41)"
+        },
+        {
+          "viec": "Nộp 01 bộ hồ sơ",
+          "ben": "SPV",
+          "coQuan": "Chi nhánh Trung tâm Phục vụ hành chính công Hà Nội",
+          "thoiHan": "Trong 10 ngày làm việc từ ngày kê khai",
+          "canCu": "[Điều 56 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-56); [Khoản 1 Điều 41 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-41)"
+        },
+        {
+          "viec": "Xét hồ sơ, cấp IRC điều chỉnh",
+          "ben": "SPV giải trình",
+          "coQuan": "Sở Tài chính",
+          "thoiHan": "3 ngày làm việc (khoản 1) hoặc 7 ngày làm việc (khoản 2) từ hồ sơ hợp lệ",
+          "canCu": "[Điều 56 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-56); [QĐ 1243/QĐ-TTPVHCC](https://luatvietnam.vn/dau-tu/quyet-dinh-1243-qd-ttpvhcc-ha-noi-2026-phe-duyet-quy-trinh-noi-bo-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-dau-tu-451387-d2.html)"
+        },
+        {
+          "viec": "Nhận IRC điều chỉnh, dùng cho hồ sơ điều chỉnh ERC",
+          "ben": "SPV",
+          "coQuan": "Chi nhánh Trung tâm Phục vụ hành chính công Hà Nội",
+          "thoiHan": "Theo giấy hẹn",
+          "canCu": "JVA Điều 4.3"
+        }
+      ],
+      "hoSo": [
+        "Văn bản đề nghị điều chỉnh dự án (Mẫu I.1.8)",
+        "Báo cáo tình hình triển khai dự án đến thời điểm điều chỉnh (Mẫu I.1.9), với trường hợp 7 ngày làm việc",
+        "Quyết định của nhà đầu tư về việc điều chỉnh, với nhà đầu tư là tổ chức",
+        "Giải trình hoặc tài liệu cho nội dung thay đổi, ví dụ năng lực tài chính và tiến độ góp vốn mới",
+        "Trường hợp đổi tiến độ, thời hạn: thêm bản sao quyết định giao đất, cho thuê đất hoặc biên bản bàn giao đất"
+      ],
+      "canCu": [
+        {
+          "vanBan": "[Điều 33 Luật 143/2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf)",
+          "noiDung": "Phải điều chỉnh khi làm thay đổi nội dung chính của IRC",
+          "hieuLuc": "01/3/2026"
+        },
+        {
+          "vanBan": "[Điều 56 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-56)",
+          "noiDung": "Hai nhóm điều chỉnh, 3 và 7 ngày làm việc",
+          "hieuLuc": "31/3/2026"
+        },
+        {
+          "vanBan": "[Khoản 1 Điều 52 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-52)",
+          "noiDung": "Thành phần hồ sơ được Điều 56.2 dẫn chiếu",
+          "hieuLuc": "31/3/2026"
+        },
+        {
+          "vanBan": "[Điều 20.1 và 21.3 Luật 143/2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf); [Điều 76 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-76)",
+          "noiDung": "Đăng ký góp vốn, mua cổ phần khi tỷ lệ sở hữu nước ngoài vượt 50%, hoặc tăng thêm khi đã vượt 50%",
+          "hieuLuc": "01/3/2026 và 31/3/2026"
+        },
+        {
+          "vanBan": "[QĐ 1243/QĐ-TTPVHCC](https://luatvietnam.vn/dau-tu/quyet-dinh-1243-qd-ttpvhcc-ha-noi-2026-phe-duyet-quy-trinh-noi-bo-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-dau-tu-451387-d2.html) ngày 15/10/2026",
+          "noiDung": "Quy trình tại Hà Nội",
+          "hieuLuc": "15/10/2026"
+        }
+      ],
+      "luuY": [
+        "Nếu nhà đầu tư tài chính được tính là nhà đầu tư trong nước, tỷ lệ sở hữu nước ngoài của SPV tăng từ khoảng 5,2% vốn điều lệ ban đầu (0,75 trên 14,5 triệu USD) lên 75% (41,25 trên 55 triệu USD). Khi đó nhiều khả năng phải đăng ký góp vốn, mua cổ phần trước, thêm 10 ngày làm việc. Nếu bên này cũng tính là nước ngoài thì tỷ lệ giữ nguyên 100%. Cách tính giả định THT có trên 50% vốn nước ngoài. Xem CXM-10.",
+        "[Điều 43 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-43) ghi chung 10 ngày làm việc cho cấp và điều chỉnh IRC trực tuyến, khác 3 và 7 ngày làm việc ở Điều 56. Hỏi Sở Tài chính thời hạn áp dụng khi nộp trực tuyến."
+      ],
+      "cotTruongHop": "Đứng tên"
+    },
+    {
+      "id": "TT-04",
+      "ten": "Điều chỉnh ERC",
+      "giaiDoan": "Giai đoạn 4 và 6",
+      "thoiHan": "3 ngày làm việc",
+      "tomTat": [
+        [
+          "Đứng tên",
+          "SPV, người đại diện theo pháp luật ký"
+        ],
+        [
+          "Nơi nộp",
+          "Cổng thông tin quốc gia về đăng ký doanh nghiệp"
+        ],
+        [
+          "Cơ quan giải quyết",
+          "Cơ quan đăng ký kinh doanh cấp tỉnh tại Hà Nội"
+        ],
+        [
+          "Thời hạn",
+          "3 ngày làm việc. NQ 12/2026 của Hà Nội chỉ rút ngắn thủ tục thành lập, không có thay đổi vốn điều lệ"
+        ],
+        [
+          "Kết quả",
+          "ERC mới, thay thế ERC cũ"
+        ]
+      ],
+      "truongHop": [
+        [
+          "Tăng vốn điều lệ từ 14,5 lên 55 triệu USD",
+          "Đăng ký thay đổi",
+          "Nộp trong 10 ngày từ khi kết thúc đợt chào bán",
+          "[Điều 123 Luật 59/2020](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-123); [Điều 30 Luật 59/2020](https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Doanh-nghiep-so-59-2020-QH14-427301.aspx); [Điều 44 NĐ 168/2025](https://thuvienphapluat.vn/phap-luat/mau-dang-ky-thay-doi-von-dieu-le-cong-ty-co-phan-moi-nhat-thu-tuc-thay-doi-von-dieu-le-cong-ty-co-p-319230-263965.html)"
+        ],
+        [
+          "Tỷ lệ, thông tin cổ đông nước ngoài thay đổi",
+          "Thông báo",
+          "Trong 10 ngày từ khi có thay đổi",
+          "[Điều 31.3 Luật 59/2020](https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Doanh-nghiep-so-59-2020-QH14-427301.aspx); [Điều 51 NĐ 168/2025](https://ketoanasean.vn/kien-thuc/thay-doi-dang-ky-doanh-nghiep-cong-ty-co-phan/)"
+        ],
+        [
+          "Chủ sở hữu hưởng lợi hoặc tỷ lệ đã kê khai thay đổi",
+          "Thông báo",
+          "Trong 10 ngày từ khi có thay đổi",
+          "[khoản 1 Điều 52 NĐ 168/2025](https://www.crowe.com/vn/vi-vn/news/beneficial-ownership-key-changes-under-decree-296-2026)"
+        ],
+        [
+          "Cổ đông không góp đủ vốn ban đầu",
+          "Đăng ký giảm vốn, thay đổi cổ đông",
+          "Trong 30 ngày sau hạn góp 90 ngày",
+          "[Điểm d khoản 3 Điều 113 Luật 59/2020](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-113)"
+        ],
+        [
+          "Bổ sung ngành nghề sau khi có IRC dự án, nếu cần",
+          "Thông báo",
+          "Trong 10 ngày từ khi có thay đổi",
+          "[Điều 31 Luật 59/2020](https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Doanh-nghiep-so-59-2020-QH14-427301.aspx); [Điều 73 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-73)"
+        ]
+      ],
+      "buoc": [
+        {
+          "viec": "Đại hội đồng cổ đông thông qua chào bán, chuyển cổ phần ưu đãi thành phổ thông và sửa điều lệ",
+          "ben": "SPV",
+          "coQuan": "Không",
+          "thoiHan": "Cùng lúc với thông báo gọi vốn",
+          "canCu": "[Khoản 5 Điều 114 Luật 59/2020](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-114); [Điều 123 Luật 59/2020](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-123); JVA Điều 4.3"
+        },
+        {
+          "viec": "DECV góp 27,54 triệu, THT góp 12,96 triệu USD vào tài khoản vốn",
+          "ben": "DECV, THT",
+          "coQuan": "Ngân hàng được phép",
+          "thoiHan": "Tối thiểu 15 ngày làm việc từ thông báo gọi vốn",
+          "canCu": "JVA Điều 4.3; [TT 38/2026/TT-NHNN](https://www.ey.com/content/dam/ey-unified-site/ey-com/vi-vn/technical/tax/documents/ey-vn-vietnam-reshapes-foreign-investment-funding-under-circular-38.pdf)"
+        },
+        {
+          "viec": "Phát hành cổ phần, chuyển đổi cổ phần ưu đãi, cập nhật sổ cổ đông",
+          "ben": "SPV",
+          "coQuan": "Không",
+          "thoiHan": "Một lần, sau khi góp đủ",
+          "canCu": "JVA Điều 4.3"
+        },
+        {
+          "viec": "Hội đồng quản trị quyết định đăng ký tăng vốn, nộp hồ sơ",
+          "ben": "SPV",
+          "coQuan": "Cơ quan đăng ký kinh doanh cấp tỉnh tại Hà Nội",
+          "thoiHan": "Trong 10 ngày từ khi kết thúc đợt chào bán",
+          "canCu": "[Điều 123 Luật 59/2020](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-123); [Điều 44 NĐ 168/2025](https://thuvienphapluat.vn/phap-luat/mau-dang-ky-thay-doi-von-dieu-le-cong-ty-co-phan-moi-nhat-thu-tuc-thay-doi-von-dieu-le-cong-ty-co-p-319230-263965.html)"
+        },
+        {
+          "viec": "Xét hồ sơ, cấp ERC mới",
+          "ben": "SPV bổ sung nếu có",
+          "coQuan": "Cơ quan đăng ký kinh doanh cấp tỉnh tại Hà Nội",
+          "thoiHan": "3 ngày làm việc",
+          "canCu": "[Khoản 3 Điều 30 Luật 59/2020](https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Doanh-nghiep-so-59-2020-QH14-427301.aspx); [Điều 44 NĐ 168/2025](https://thuvienphapluat.vn/phap-luat/mau-dang-ky-thay-doi-von-dieu-le-cong-ty-co-phan-moi-nhat-thu-tuc-thay-doi-von-dieu-le-cong-ty-co-p-319230-263965.html)"
+        },
+        {
+          "viec": "Thông báo thay đổi cổ đông nước ngoài và chủ sở hữu hưởng lợi, công bố nội dung mới",
+          "ben": "SPV",
+          "coQuan": "Cơ quan đăng ký kinh doanh cấp tỉnh tại Hà Nội",
+          "thoiHan": "Trong 10 ngày từ khi có thay đổi. Nên nộp cùng hồ sơ tăng vốn",
+          "canCu": "[Điều 31, 32 Luật 59/2020](https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Doanh-nghiep-so-59-2020-QH14-427301.aspx); [khoản 1 Điều 52 NĐ 168/2025](https://www.crowe.com/vn/vi-vn/news/beneficial-ownership-key-changes-under-decree-296-2026)"
+        }
+      ],
+      "hoSo": [
+        "Giấy đề nghị đăng ký thay đổi (Mẫu số 12)",
+        "Nghị quyết Đại hội đồng cổ đông về chào bán cổ phần, nêu số cổ phần và giao Hội đồng quản trị làm thủ tục",
+        "Nghị quyết hoặc quyết định của Hội đồng quản trị về đăng ký tăng vốn sau đợt chào bán",
+        "Giấy tờ chứng minh đã thanh toán đủ cổ phần, ví dụ xác nhận của ngân hàng mở tài khoản vốn",
+        "Văn bản chấp thuận của Sở Tài chính về góp vốn, mua cổ phần, nếu thuộc diện đăng ký (mã 1.009729)",
+        "Danh sách chủ sở hữu hưởng lợi mới (Mẫu số 10)"
+      ],
+      "canCu": [
+        {
+          "vanBan": "[Điều 30, 31, 32 Luật 59/2020](https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Doanh-nghiep-so-59-2020-QH14-427301.aspx)",
+          "noiDung": "Hạn đăng ký, thông báo thay đổi 10 ngày; xử lý 3 ngày làm việc; công bố",
+          "hieuLuc": "01/01/2021, sửa bởi Luật 76/2025 từ 01/7/2025"
+        },
+        {
+          "vanBan": "[Điều 114 Luật 59/2020](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-114), [Điều 123 Luật 59/2020](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-123)",
+          "noiDung": "Chuyển cổ phần ưu đãi thành phổ thông; chào bán cổ phần để tăng vốn",
+          "hieuLuc": "01/01/2021, sửa bởi Luật 76/2025 từ 01/7/2025"
+        },
+        {
+          "vanBan": "[Điều 44 NĐ 168/2025](https://thuvienphapluat.vn/phap-luat/mau-dang-ky-thay-doi-von-dieu-le-cong-ty-co-phan-moi-nhat-thu-tuc-thay-doi-von-dieu-le-cong-ty-co-p-319230-263965.html)",
+          "noiDung": "Hồ sơ thay đổi vốn điều lệ",
+          "hieuLuc": "01/7/2025, sửa bởi NĐ 296/2026 từ 23/7/2026"
+        },
+        {
+          "vanBan": "[Điều 51 NĐ 168/2025](https://ketoanasean.vn/kien-thuc/thay-doi-dang-ky-doanh-nghiep-cong-ty-co-phan/), [khoản 1 Điều 52 NĐ 168/2025](https://www.crowe.com/vn/vi-vn/news/beneficial-ownership-key-changes-under-decree-296-2026)",
+          "noiDung": "Thông báo cổ đông nước ngoài và chủ sở hữu hưởng lợi",
+          "hieuLuc": "01/7/2025, sửa bởi NĐ 296/2026 từ 23/7/2026"
+        },
+        {
+          "vanBan": "[TT 121/2026/TT-BTC](https://luatvietnam.vn/tin-van-ban-moi/thong-tu-121-2026-btc-tu-21-8-2026-thay-the-9-bieu-mau-dang-ky-doanh-nghiep-186-111792-article.html)",
+          "noiDung": "Mẫu số 10 và 12 mới",
+          "hieuLuc": "21/8/2026"
+        }
+      ],
+      "luuY": [
+        "Vốn trên IRC và ERC phải khớp nhau trước khi nộp PTA. Vì vậy nên có IRC điều chỉnh rồi mới nộp hồ sơ ERC.",
+        "Nếu làm lần lượt gọi vốn 15, IRC 7 rồi ERC 3 ngày làm việc từ ngày 29/4/2027 thì đến khoảng 07/6/2027 mới xong, quá mốc nộp PTA 31/5/2027. Làm hồ sơ IRC song song với gọi vốn thì xong khoảng 27/5/2027. Đây là phép tính theo thời hạn tối thiểu, đã trừ nghỉ lễ 30/4 và 01/5."
+      ],
+      "cotTruongHop": "Loại thủ tục"
+    },
+    {
+      "id": "TT-05",
+      "ten": "PTA: cho phép chuyển nhượng dự án K2-HH1",
+      "giaiDoan": "Giai đoạn 4 và 5",
+      "thoiHan": "17 hoặc 7 ngày làm việc",
+      "tomTat": [
+        [
+          "Khi nào làm",
+          "Sau khi ký DA và góp đủ 55 triệu USD (JVA Điều 4.3)"
+        ],
+        [
+          "Đứng tên",
+          "THT, là nhà đầu tư chuyển nhượng. SPV cung cấp hồ sơ bên nhận. DECV không đứng tên"
+        ],
+        [
+          "Nơi nộp",
+          "Chi nhánh Trung tâm Phục vụ hành chính công Hà Nội, bưu chính, hoặc trực tuyến trên Cổng Dịch vụ công quốc gia"
+        ],
+        [
+          "Cơ quan thụ lý",
+          "Sở Tài chính Hà Nội ở mọi nhánh"
+        ],
+        [
+          "Kết quả",
+          "Nhánh A: Quyết định của Chủ tịch UBND TP điều chỉnh nhà đầu tư. Nhánh B: IRC điều chỉnh của Sở Tài chính"
+        ]
+      ],
+      "truongHop": [
+        [
+          "Nhánh A, mã 1.009644: có chấp thuận chủ trương và Quyết định chấp thuận nhà đầu tư, chuyển nhượng không đổi nội dung chủ trương",
+          "Chủ tịch UBND TP quyết định",
+          "17 ngày làm việc",
+          "[Khoản 8 Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57)"
+        ],
+        [
+          "Nhánh B, mã 1.009647: có IRC, không thuộc diện chấp thuận chủ trương hoặc không thuộc trường hợp phải điều chỉnh chủ trương",
+          "Sở Tài chính cấp IRC điều chỉnh",
+          "7 ngày làm việc",
+          "[Khoản 11 Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57); [Khoản 2 Điều 56 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-56)"
+        ],
+        [
+          "Mã 1.009646: chuyển nhượng làm thay đổi nội dung chủ trương",
+          "Chủ tịch UBND TP chấp thuận điều chỉnh chủ trương",
+          "17 ngày làm việc, theo [danh mục thủ tục của Hải Phòng theo cùng nghị định](https://luatvietnam.vn/dau-tu/quyet-dinh-2080-qd-ubnd-hai-phong-2026-cong-bo-thu-tuc-hanh-chinh-moi-sua-doi-bo-sung-bai-bo-so-tai-chinh-436521-d2.html)",
+          "[Khoản 6, 7 Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57)"
+        ]
+      ],
+      "buoc": [
+        {
+          "viec": "Rà điều kiện chuyển nhượng và tập hợp chứng từ GPMB, giao đất, nghĩa vụ tài chính đã hoàn thành",
+          "ben": "THT",
+          "coQuan": "Cơ quan thuế xác nhận nghĩa vụ",
+          "thoiHan": "Trước khi nộp",
+          "canCu": "[Khoản 1 Điều 34 Luật 143/2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf); [Điều 40.1, 40.3 Luật 29/2023](https://hethongphapluat.com/luat-kinh-doanh-bat-dong-san-2023/dieu-40)"
+        },
+        {
+          "viec": "Chuẩn bị hồ sơ bên nhận: ERC, IRC đã tăng vốn, vốn chủ tối thiểu 20%",
+          "ben": "SPV",
+          "coQuan": "Không",
+          "thoiHan": "Trước khi nộp",
+          "canCu": "[Điểm g khoản 5 Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57); [Điều 9.2 Luật 29/2023](https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx)"
+        },
+        {
+          "viec": "Nộp 01 bộ hồ sơ, kèm bản điện tử",
+          "ben": "THT nộp, SPV phối hợp",
+          "coQuan": "Chi nhánh Trung tâm Phục vụ hành chính công Hà Nội",
+          "thoiHan": "Trong 4 tháng từ ngày DA có hiệu lực, theo DA Điều 3.3",
+          "canCu": "[Khoản 5 Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57); [QĐ 1243/QĐ-TTPVHCC](https://luatvietnam.vn/dau-tu/quyet-dinh-1243-qd-ttpvhcc-ha-noi-2026-phe-duyet-quy-trinh-noi-bo-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-dau-tu-451387-d2.html)"
+        },
+        {
+          "viec": "Nhánh A: gửi hồ sơ lấy ý kiến",
+          "ben": "THT giải trình",
+          "coQuan": "Sở Tài chính",
+          "thoiHan": "2 ngày làm việc từ hồ sơ hợp lệ",
+          "canCu": "[Điểm b khoản 8 Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57)"
+        },
+        {
+          "viec": "Nhánh A: các cơ quan trả lời",
+          "ben": "THT, SPV giải trình khi được hỏi",
+          "coQuan": "Cơ quan được lấy ý kiến",
+          "thoiHan": "7 ngày làm việc",
+          "canCu": "[Điểm c khoản 8 Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57)"
+        },
+        {
+          "viec": "Nhánh A: lập báo cáo thẩm định",
+          "ben": "THT giải trình",
+          "coQuan": "Sở Tài chính",
+          "thoiHan": "14 ngày làm việc từ hồ sơ hợp lệ, đã gồm hai bước lấy ý kiến",
+          "canCu": "[Điểm d khoản 8 Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57)"
+        },
+        {
+          "viec": "Nhánh A: quyết định chấp thuận điều chỉnh nhà đầu tư",
+          "ben": "Nhận kết quả",
+          "coQuan": "Chủ tịch UBND TP Hà Nội",
+          "thoiHan": "3 ngày làm việc từ khi nhận báo cáo thẩm định",
+          "canCu": "[Điểm đ khoản 8 Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57)"
+        },
+        {
+          "viec": "Nhánh B, thay cho bốn bước nhánh A: xét điều kiện và cấp IRC điều chỉnh",
+          "ben": "THT, SPV nhận kết quả",
+          "coQuan": "Sở Tài chính",
+          "thoiHan": "7 ngày làm việc từ hồ sơ hợp lệ",
+          "canCu": "[Khoản 11 Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57); [Khoản 2 Điều 56 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-56)"
+        },
+        {
+          "viec": "Ký PTC theo mẫu",
+          "ben": "THT, SPV",
+          "coQuan": "Không",
+          "thoiHan": "5 ngày từ PTA, theo DA Điều 3.4",
+          "canCu": "Mẫu Phụ lục X, [124/VBHN-BXD](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/124-vbhn-bxd.signed.pdf)"
+        }
+      ],
+      "hoSo": [
+        "Văn bản đề nghị điều chỉnh dự án. Nhánh A dùng văn bản đề nghị chấp thuận điều chỉnh nhà đầu tư",
+        "Báo cáo tình hình thực hiện dự án đến thời điểm chuyển nhượng",
+        "Hợp đồng hoặc hợp đồng nguyên tắc chuyển nhượng",
+        "Tài liệu tư cách pháp lý của THT và SPV",
+        "Bản sao IRC, Quyết định chấp thuận chủ trương, Quyết định chấp thuận nhà đầu tư, nếu có",
+        "Năng lực tài chính của SPV: báo cáo tài chính 2 năm hoặc kiểm toán vốn chủ, cam kết của công ty mẹ hay tổ chức tài chính, bảo lãnh, hoặc thuyết minh. SPV mới lập nên dùng kiểm toán vốn chủ"
+      ],
+      "canCu": [
+        {
+          "vanBan": "[Điều 41.1 Luật 29/2023](https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx)",
+          "noiDung": "Dự án đã được cấp, điều chỉnh IRC hoặc chấp thuận nhà đầu tư thì chuyển nhượng theo pháp luật đầu tư",
+          "hieuLuc": "01/8/2024"
+        },
+        {
+          "vanBan": "[Điều 34, 51.7 Luật 143/2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf)",
+          "noiDung": "Điều kiện và thủ tục chuyển nhượng dự án",
+          "hieuLuc": "01/3/2026"
+        },
+        {
+          "vanBan": "[Điều 57 NĐ 96/2026](https://hethongphapluat.com/nghi-dinh-96-2026-nd-cp-huong-dan-luat-dau-tu/dieu-57), [Công báo số 215 ngày 15/4/2026](https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/15/469246-1776231901_v1_1776237499_signed.pdf)",
+          "noiDung": "Hồ sơ và trình tự từng nhánh",
+          "hieuLuc": "31/3/2026"
+        },
+        {
+          "vanBan": "[QĐ 1243/QĐ-TTPVHCC](https://luatvietnam.vn/dau-tu/quyet-dinh-1243-qd-ttpvhcc-ha-noi-2026-phe-duyet-quy-trinh-noi-bo-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-dau-tu-451387-d2.html) ngày 15/10/2026",
+          "noiDung": "Danh mục và quy trình tại Hà Nội. Phần chi tiết của mã 1.009644 chưa đọc được",
+          "hieuLuc": "15/10/2026"
+        },
+        {
+          "vanBan": "Luật 48/2026/QH16",
+          "noiDung": "Luật kinh doanh bất động sản mới. Phạm vi chuyển tiếp với hồ sơ tuyến đầu tư: CHƯA XÁC MINH",
+          "hieuLuc": "01/7/2027"
+        }
+      ],
+      "luuY": [
+        "Starlake thuộc nhánh nào: CHƯA XÁC MINH, xem HD-02. Kết luận này quyết định thời hạn và người ký.",
+        "Tổng 17 ngày làm việc của nhánh A là 14 ngày thẩm định, đã gồm lấy ý kiến, cộng 3 ngày quyết định. [Danh mục thủ tục của Hải Phòng theo cùng nghị định](https://luatvietnam.vn/dau-tu/quyet-dinh-2080-qd-ubnd-hai-phong-2026-cong-bo-thu-tuc-hanh-chinh-moi-sua-doi-bo-sung-bai-bo-so-tai-chinh-436521-d2.html) cũng ghi 17 ngày làm việc.",
+        "DA có được chấp nhận là hợp đồng nguyên tắc trong hồ sơ không: CHƯA XÁC MINH, xem RR-17.",
+        "Thời hạn chỉ tính từ hồ sơ hợp lệ. Thời hạn cơ quan yêu cầu bổ sung hồ sơ PTA: CHƯA XÁC MINH."
+      ],
+      "cotTruongHop": "Cơ quan và kết quả"
+    }
+  ]
+}
